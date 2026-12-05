@@ -4481,6 +4481,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   color: #49372f;
   font-size: 0.98rem;
   font-weight: 650;
+  line-height: 1.35;
 }
 
 .foundation-role-dates {
@@ -4514,7 +4515,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   margin: 0;
   color: #49372f;
   font-size: clamp(1.55rem, 2.2vw, 1.9rem);
-  line-height: 1.15;
+  line-height: 1.2;
 }
 
 .foundation-intro {

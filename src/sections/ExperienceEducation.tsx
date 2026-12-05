@@ -188,7 +188,7 @@ export function ExperienceEducationSection() {
                 <div className="foundation-role-meta">
                   <CalendarIcon />
                   <div>
-                    <p className="foundation-role-name">Technical Support Engineer</p>
+                    <p className="foundation-role-name">App Ops Engineer – SEG (Software Engineering AMS)</p>
                     <p className="foundation-role-dates">2021 – Present</p>
                     <p className="foundation-role-status">
                       <span />
@@ -198,7 +198,7 @@ export function ExperienceEducationSection() {
                 </div>
               </aside>
               <div className="foundation-main">
-                <h3 className="display foundation-role-title">Technical Support Engineer</h3>
+                <h3 className="display foundation-role-title">App Ops Engineer – SEG (Software Engineering AMS)</h3>
                 <p className="foundation-intro">
                   Supporting 100+ applications in the agriculture domain, I work at the intersection of
                   customers, product and development teams to solve complex issues and improve service quality.
