@@ -142,9 +142,6 @@ export const about = {
     },
   ],
   qualification: ["Product Management", "with Generative &", "Agentic AI"],
-  goalHeading: "Looking for Product Manager Roles.",
-  goalBody:
-    "Ready to bring my technical experience, customer empathy and product mindset to a Product Manager role.",
 }
 
 export type Tone = "peach" | "sage" | "lavender" | "sunset"

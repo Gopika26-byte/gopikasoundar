@@ -37,25 +37,6 @@ function BooksMark() {
   )
 }
 
-function TargetBriefcase() {
-  return (
-    <svg viewBox="0 0 220 168" role="img" aria-label="Target with an arrow in the centre and a briefcase">
-      <circle cx="86" cy="78" r="58" fill="#F8D5C8" />
-      <circle cx="86" cy="78" r="43" fill="#FFF8F5" />
-      <circle cx="86" cy="78" r="28" fill="#F0A894" />
-      <circle cx="86" cy="78" r="15" fill="#FFF8F5" />
-      <circle cx="86" cy="78" r="6" fill="#E98C76" />
-      <path d="M158 24 96 72" stroke="#C9846C" strokeWidth="3.2" strokeLinecap="round" />
-      <path d="M92 66l18 2-8 14z" fill="#C9846C" />
-      <path d="M158 24l-8 16 18 1z" fill="#EFC56D" />
-      <path d="M146 14l8 7M164 12l3 9" stroke="#E7C56A" strokeWidth="2.2" strokeLinecap="round" />
-      <rect x="112" y="102" width="76" height="46" rx="8" fill="#CDB6E4" />
-      <path d="M136 102v-8a14 11 0 0 1 28 0v8" fill="none" stroke="#B995CE" strokeWidth="3.2" />
-      <rect x="144" y="118" width="12" height="8" rx="2" fill="#FFF8F5" />
-    </svg>
-  )
-}
-
 const marks = {
   peach: LaptopMark,
   cream: BulbMark,
@@ -145,25 +126,6 @@ export function About() {
             </div>
             <JourneyPath />
           </div>
-        </div>
-      </section>
-
-      <section className="journey-goal" aria-labelledby="career-goal-heading">
-        <div className="journey-about-inner mx-auto max-w-[1120px] px-5 sm:px-8">
-          <Reveal>
-            <div className="journey-goal-panel">
-              <div className="journey-goal-art">
-                <TargetBriefcase />
-              </div>
-              <span className="journey-goal-rule" aria-hidden="true" />
-              <div className="journey-goal-copy">
-                <h2 id="career-goal-heading" className="display">
-                  {about.goalHeading}
-                </h2>
-                <p>{about.goalBody}</p>
-              </div>
-            </div>
-          </Reveal>
         </div>
       </section>
     </>

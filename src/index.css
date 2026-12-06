@@ -2691,18 +2691,10 @@ dialog.teardown-lightbox::backdrop {
     linear-gradient(180deg, #faf7f2 0%, #f7efe8 100%);
 }
 
-.journey-about,
-.journey-goal {
+.journey-about {
   background: #fffaf7;
   color: #49372f;
-}
-
-.journey-about {
-  padding: 4.5rem 0 0.35rem;
-}
-
-.journey-goal {
-  padding: 0.85rem 0 4.75rem;
+  padding: 4.5rem 0 4.75rem;
 }
 
 .journey-kicker-row {
@@ -2906,74 +2898,9 @@ dialog.teardown-lightbox::backdrop {
   display: block;
 }
 
-.journey-goal-panel {
-  display: grid;
-  grid-template-columns: 1fr;
-  justify-items: start;
-  gap: 1rem;
-  padding: 1.35rem 1.2rem 1.45rem;
-  border-radius: 1.8rem;
-  background: #fde8e1;
-}
-
-.journey-goal-art {
-  display: grid;
-  width: min(100%, 16.5rem);
-  height: 11.5rem;
-  place-items: center;
-  border-radius: 48% 52% 46% 54% / 46% 42% 58% 54%;
-  background: #f3e7f8;
-}
-
-.journey-goal-art svg {
-  width: 13.5rem;
-  height: auto;
-}
-
-.journey-goal-rule {
-  width: 2.6rem;
-  height: 2px;
-  border-radius: 999px;
-  background: #e98c76;
-}
-
-.journey-goal-copy h2 {
-  margin: 0;
-  color: #49372f;
-  font-size: clamp(1.85rem, 3.2vw, 2.7rem);
-  line-height: 1.12;
-}
-
-.journey-goal-copy p {
-  max-width: 36rem;
-  margin: 0.7rem 0 0;
-  color: #5c4e48;
-  font-size: 1.0625rem;
-  line-height: 1.6;
-}
-
 @media (min-width: 720px) {
   .journey-heading-line {
     display: block;
-  }
-}
-
-@media (min-width: 768px) {
-  .journey-goal-panel {
-    grid-template-columns: auto 2px minmax(0, 1fr);
-    align-items: center;
-    gap: 1.6rem;
-    padding: 1.35rem 2.2rem 1.35rem 1.35rem;
-  }
-
-  .journey-goal-rule {
-    width: 2px;
-    height: 7.5rem;
-  }
-
-  .journey-goal-art {
-    width: 17.5rem;
-    height: 12.5rem;
   }
 }
 
