@@ -13,10 +13,13 @@ export function Work() {
     <section id="work" className="bg-white/40">
       <div className="mx-auto max-w-[1180px] px-5 py-20 sm:px-8 md:py-28">
         <Reveal>
-          <p className="eyebrow">Featured work</p>
-          <h2 className="display mt-3 text-[clamp(2.4rem,4vw,3.5rem)] text-ink">
-            From problems to progress.
-          </h2>
+          <div className="study-intro">
+            <p className="study-intro-kicker">Featured work</p>
+            <h2 className="study-intro-title display">Product case studies</h2>
+            <p className="study-intro-lead">
+              Real problems, user insights, product decisions and measurable impact.
+            </p>
+          </div>
         </Reveal>
 
         <div id="work-start" className="work-showcases">
