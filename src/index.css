@@ -1832,261 +1832,224 @@ dialog.teardown-lightbox::backdrop {
   }
 }
 
-.myntra-card {
-  display: grid;
-  gap: 1.25rem;
-  padding: 1.25rem;
-  overflow: hidden;
-  color: #29232b;
-  background: #fff9f5;
-  border: 1px solid #f0e4dc;
-  border-radius: 1.25rem;
-  box-shadow: 0 10px 28px rgba(41, 35, 43, 0.05);
-  transition: box-shadow 180ms ease;
+@media (min-width: 1020px) {
+  .work-showcases {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  .work-showcases > .reveal {
+    display: flex;
+    flex-direction: column;
+  }
 }
 
-.myntra-card:hover {
-  box-shadow: 0 16px 36px rgba(41, 35, 43, 0.08);
-}
-
-.myntra-card-kicker {
+.study-intro-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
   margin: 0;
   color: #e98c76;
   font-size: 0.72rem;
-  font-weight: 650;
-  letter-spacing: 0.12em;
-  line-height: 1.45;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
 }
 
-.myntra-card-status {
-  margin: 0.65rem 0 0;
-  color: #716b65;
-  font-size: 0.92rem;
-  font-weight: 550;
-  line-height: 1.4;
+.study-intro-kicker::before {
+  content: "";
+  width: 1.6rem;
+  height: 2px;
+  border-radius: 999px;
+  background: #e98c76;
 }
 
-.myntra-card-title {
-  max-width: 16em;
-  margin: 0.55rem 0 0;
+.study-intro-title {
+  margin: 0.75rem 0 0;
   color: #29232b;
-  font-family: var(--font-serif);
-  font-size: clamp(1.85rem, 2.4vw, 2.45rem);
+  font-size: clamp(2.15rem, 3.4vw, 2.9rem);
   font-weight: 400;
-  line-height: 1.12;
+  line-height: 1.08;
   letter-spacing: -0.02em;
 }
 
-.myntra-card-summary {
+.study-intro-lead {
   max-width: 36rem;
-  margin: 0.75rem 0 0;
-  color: #29232b;
-  font-size: 1rem;
-  line-height: 1.55;
+  margin: 0.6rem 0 0;
+  color: #4a433e;
+  font-size: 1.02rem;
+  line-height: 1.5;
 }
 
-.myntra-card-panel {
-  max-width: 36rem;
-  margin-top: 1.15rem;
-  padding: 1rem 1.1rem;
+.study-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
   color: #29232b;
   background: #ffffff;
-  border: 1px solid #f6ddd2;
-  border-radius: 0.9rem;
+  border: 1px solid #f0e4dc;
+  border-radius: 1rem;
+  box-shadow: 0 8px 22px rgba(41, 35, 43, 0.05);
+  transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-.myntra-card-panel h4 {
+.study-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(41, 35, 43, 0.08);
+}
+
+.study-card-photo {
+  display: block;
+  width: 100%;
+  height: 11.25rem;
+  object-fit: cover;
+  transition: transform 280ms ease;
+}
+
+.study-card:hover .study-card-photo {
+  transform: scale(1.03);
+}
+
+.study-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.05rem 1.05rem 1.15rem;
+}
+
+.study-card-category {
+  align-self: flex-start;
   margin: 0;
+  padding: 0.24rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.study-card-category--peach {
+  background: #f6ddd2;
+  color: #8f4a3a;
+}
+
+.study-card-category--lavender {
+  background: #e6dfec;
+  color: #29232b;
+}
+
+.study-card-title {
+  margin: 0.75rem 0 0;
   color: #29232b;
   font-family: var(--font-serif);
-  font-size: 1.2rem;
+  font-size: 1.55rem;
   font-weight: 400;
-  letter-spacing: 0;
-  line-height: 1.25;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
 }
 
-.myntra-card-panel p {
+.study-card-desc {
   margin: 0.4rem 0 0;
   color: #4a433e;
-  font-size: 0.95rem;
-  font-weight: 450;
-  line-height: 1.55;
-}
-
-.myntra-card-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.25rem;
-}
-
-.myntra-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.45rem;
-  min-height: 2.65rem;
-  padding: 0.55rem 1.05rem;
-  color: #29232b;
   font-size: 0.92rem;
-  font-weight: 600;
-  line-height: 1.2;
-  text-decoration: none;
-  border-radius: 999px;
-  transition: background-color 160ms ease, border-color 160ms ease;
+  line-height: 1.45;
 }
 
-.myntra-btn:focus-visible {
-  outline: 2px solid #29232b;
-  outline-offset: 3px;
-}
-
-.myntra-btn--fill {
-  background: #e98c76;
-  color: #fff;
-}
-
-.myntra-btn--fill:hover,
-.myntra-btn--fill:focus-visible {
-  background: #d97862;
-}
-
-.myntra-btn--line {
-  background: #fff;
-  border: 1px solid #e98c76;
-}
-
-.myntra-btn--line:hover,
-.myntra-btn--line:focus-visible {
-  background: #fff9f5;
-}
-
-.myntra-card-stage {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 16rem;
-  padding: 1.25rem;
-  border-radius: 1rem;
-  background: #f6ddd2;
-}
-
-.myntra-card-phone {
-  display: block;
-  width: min(100%, 16.5rem);
-  height: auto;
-  object-fit: contain;
-}
-
-@media (max-width: 519px) {
-  .myntra-card-actions {
-    flex-direction: column;
-    align-items: stretch;
-  }
-}
-
-@media (min-width: 760px) {
-  .myntra-card {
-    grid-template-columns: minmax(0, 1.02fr) minmax(16rem, 0.98fr);
-    align-items: stretch;
-    gap: 0;
-    padding: 0;
-  }
-
-  .myntra-card-copy {
-    padding: 1.75rem 1.35rem 1.6rem 1.85rem;
-  }
-
-  .myntra-card-title {
-    font-size: clamp(2rem, 2.3vw, 2.45rem);
-  }
-
-  .myntra-card-stage {
-    min-height: 100%;
-    margin: 0.85rem 0.85rem 0.85rem 0;
-    border-radius: 1rem;
-  }
-
-  .myntra-card-phone {
-    width: min(100%, 17.5rem);
-    height: auto;
-  }
-}
-
-.cmv-card .myntra-card-stage {
-  background: #efe8f2;
-}
-
-.cmv-card .myntra-card-title {
-  max-width: 14em;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .myntra-card {
-    transition: none;
-  }
-}
-
-.tc-card .myntra-card-title {
-  max-width: 16em;
-}
-
-.tc-card .myntra-card-stage {
-  background: #fff3ee;
-}
-
-.tc-tags {
-  display: flex;
-  flex-wrap: wrap;
+.study-card-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.45rem;
-  max-width: 34rem;
-  margin: 0.95rem 0 0;
+  margin: 1rem 0 0;
   padding: 0;
   list-style: none;
 }
 
-.tc-tags li {
-  padding: 0.32rem 0.65rem;
-  border-radius: 999px;
-  background: #fff;
-  box-shadow: inset 0 0 0 1px #f6ddd2;
+.study-card-highlights li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.12rem;
+  min-width: 0;
+  color: #e98c76;
+}
+
+.study-card-highlights strong {
   color: #29232b;
-  font-size: 0.8rem;
-  font-weight: 600;
+  font-size: 0.92rem;
+  font-weight: 650;
+  line-height: 1.2;
 }
 
-.tc-decision {
-  max-width: 36rem;
-  margin: 0.9rem 0 0;
-  padding: 0.7rem 0.85rem;
-  border-left: 2px solid #e6dfec;
-  border-radius: 0;
-  background: #fff;
-  color: #29232b;
-  font-size: 0.95rem;
-  line-height: 1.5;
+.study-card-highlights span {
+  color: #716b65;
+  font-size: 0.68rem;
+  font-weight: 500;
+  line-height: 1.25;
 }
 
-.tc-decision strong {
-  font-weight: 750;
+.study-card-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin-top: auto;
+  padding-top: 1.15rem;
 }
 
-.tc-card .myntra-btn--fill {
+.study-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.5rem;
+  padding: 0.45rem 0.95rem;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 650;
+  line-height: 1.2;
+  text-decoration: none;
   background: #e98c76;
+  border-radius: 999px;
+  transition: background-color 160ms ease;
 }
 
-.tc-card .myntra-btn--fill:hover,
-.tc-card .myntra-btn--fill:focus-visible {
+.study-card-cta:hover,
+.study-card-cta:focus-visible {
   background: #d97862;
 }
 
-.tc-card .myntra-btn--line {
-  border-color: #e98c76;
+.study-card-cta:focus-visible,
+.study-card-notion:focus-visible {
+  outline: 2px solid #29232b;
+  outline-offset: 3px;
 }
 
-.tc-card .myntra-btn--line:hover,
-.tc-card .myntra-btn--line:focus-visible {
-  background: #fff9f5;
+.study-card-notion {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #716b65;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.study-card-notion:hover,
+.study-card-notion:focus-visible {
+  color: #29232b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .study-card,
+  .study-card-photo {
+    transition: none;
+  }
+
+  .study-card:hover,
+  .study-card:hover .study-card-photo {
+    transform: none;
+  }
 }
 
 .prd-doc {
