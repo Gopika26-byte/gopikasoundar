@@ -1,10 +1,10 @@
 .loop-study {
-  --loop: #7A5CF5;
-  --loop-deep: #2A1E3D;
+  --loop: #e98c76;
+  --loop-deep: #29232b;
   position: relative;
   z-index: 0;
-  color: #2A1E3D;
-  background: #EAE6F2;
+  color: #29232b;
+  background: #fff9f5;
 }
 
 .loop-bar {
@@ -14,7 +14,7 @@
 }
 
 .loop-bar a {
-  color: #645E5A;
+  color: #716b65;
   font-size: 0.92rem;
   font-weight: 600;
   text-decoration: none;
@@ -44,7 +44,7 @@
   padding-top: 1.5rem;
   padding-bottom: 1.4rem;
   overflow: hidden;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #f0e4dc;
   border-radius: 1.25rem;
   background: #ffffff;
   box-shadow: 0 10px 28px rgba(41, 35, 43, 0.05);
@@ -81,7 +81,7 @@
   margin: 0.7rem 0 0;
   padding: 0.35rem 0.75rem;
   border-radius: 999px;
-  background: #D8D0E5;
+  background: #f6cfc2;
   font-family: var(--font-serif);
   font-size: 1.15rem;
 }
@@ -96,7 +96,7 @@
 .loop-intro p,
 .loop-note {
   margin: 0;
-  color: #2A1E3D;
+  color: #3f342f;
   line-height: 1.5;
 }
 
@@ -111,11 +111,11 @@
   padding: 0.75rem 0.8rem;
   border-radius: 1rem;
   background: rgba(255, 255, 255, 0.86);
-  box-shadow: inset 0 0 0 1px #D8D0E5;
+  box-shadow: inset 0 0 0 1px #f0d8ce;
 }
 
 .loop-facts dt {
-  color: #7A5CF5;
+  color: #a56b5c;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -171,7 +171,7 @@
 
 .loop-study .case-toc-link:hover,
 .loop-study .case-toc-link:focus-visible {
-  background: #E6E1FB;
+  background: #fff1ea;
   color: var(--loop-deep);
 }
 
@@ -195,12 +195,12 @@
 }
 
 .loop-study .case-section--emphasis {
-  background: #EAE6F2;
+  background: #fff9f5;
 }
 
 .loop-study .case-section > p:first-child {
   margin: 0;
-  color: #7A5CF5;
+  color: #e98c76;
   font-family: var(--font-serif);
   font-size: 2.3rem;
   line-height: 0.8;
@@ -236,7 +236,7 @@
 .loop-study .case-chart {
   padding: 0.8rem 0.85rem;
   border-radius: 1rem;
-  background: #FFFFFF;
+  background: #fff6f2;
   box-shadow: inset 0 0 0 1px rgba(217, 111, 91, 0.12);
 }
 
@@ -258,7 +258,7 @@
 
 .loop-study .case-columns li {
   margin-top: 0.35rem;
-  color: #2A1E3D;
+  color: #3f342f;
   font-size: 0.92rem;
 }
 
@@ -279,7 +279,7 @@
   margin: 0;
   padding: 1rem 1.05rem;
   border-radius: 1.15rem;
-  background: #2A1E3D;
+  background: #e98c76;
   color: #fff;
   font-family: var(--font-serif);
   font-size: 1.25rem;
@@ -289,7 +289,7 @@
 .loop-study .case-note,
 .loop-study .case-formula {
   margin: 0;
-  color: #2A1E3D;
+  color: #3f342f;
 }
 
 .loop-study .case-steps li {
@@ -312,7 +312,7 @@
 
 .loop-study .case-steps p {
   margin: 0.25rem 0 0;
-  color: #2A1E3D;
+  color: #3f342f;
   font-size: 0.92rem;
 }
 
@@ -346,7 +346,7 @@
   bottom: -0.45rem;
   left: 1.55rem;
   width: 2px;
-  background: #D8D0E5;
+  background: #f0c3b6;
 }
 
 .loop-study .case-flow li:first-child::before {
@@ -410,7 +410,7 @@
 }
 
 .loop-study .case-table th {
-  background: #E6E1FB;
+  background: #fff1ea;
   color: var(--loop-deep);
 }
 

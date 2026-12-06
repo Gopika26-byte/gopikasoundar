@@ -3,21 +3,21 @@
 @theme {
   --font-serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --color-ivory: #EAE6F2;
-  --color-ink: #2A1E3D;
-  --color-muted: #645E5A;
-  --color-line: #D8D0E5;
-  --color-coral: #7A5CF5;
-  --color-coral-deep: #7A5CF5;
-  --color-peach: #E6E1FB;
-  --color-sunset: #7A5CF5;
-  --color-sage: #E6E1FB;
-  --color-sage-deep: #2A1E3D;
-  --color-charcoal: #2A1E3D;
-  --color-lavender: #E6E1FB;
-  --shadow-soft: 0 10px 30px rgba(42, 30, 61, 0.06);
-  --shadow-raise: 0 18px 44px rgba(42, 30, 61, 0.1);
-  --shadow-nav: 0 14px 40px rgba(42, 30, 61, 0.12);
+  --color-ivory: #faf7f2;
+  --color-ink: #25231f;
+  --color-muted: #716b65;
+  --color-line: #e9e1d8;
+  --color-coral: #f07868;
+  --color-coral-deep: #b84538;
+  --color-peach: #f6ddd2;
+  --color-sunset: #efb9b0;
+  --color-sage: #c8d8c1;
+  --color-sage-deep: #3d5a46;
+  --color-charcoal: #262421;
+  --color-lavender: #e6dfec;
+  --shadow-soft: 0 10px 30px rgba(70, 48, 30, 0.06);
+  --shadow-raise: 0 18px 44px rgba(70, 48, 30, 0.1);
+  --shadow-nav: 0 14px 40px rgba(60, 40, 24, 0.12);
 }
 
 html {
@@ -40,12 +40,12 @@ body {
 }
 
 ::selection {
-  background: #E6E1FB;
-  color: #2A1E3D;
+  background: #f6ddd2;
+  color: #25231f;
 }
 
 :focus-visible {
-  outline: 2px solid #7A5CF5;
+  outline: 2px solid #b84538;
   outline-offset: 3px;
 }
 
@@ -64,8 +64,8 @@ h2[id] {
 }
 
 .glass {
-  background: rgba(234, 230, 242, 0.72);
-  border: 1px solid rgba(216, 208, 229, 0.95);
+  background: rgba(255, 252, 248, 0.72);
+  border: 1px solid rgba(233, 225, 216, 0.95);
   box-shadow:
     0 10px 30px rgba(72, 48, 28, 0.06),
     inset 0 1px 0 rgba(255, 255, 255, 0.75);
@@ -74,10 +74,10 @@ h2[id] {
 }
 
 .glass-strong {
-  background: rgba(234, 230, 242, 0.88);
-  border: 1px solid rgba(216, 208, 229, 1);
+  background: rgba(255, 252, 248, 0.88);
+  border: 1px solid rgba(233, 225, 216, 1);
   box-shadow:
-    0 16px 44px rgba(42, 30, 61, 0.12),
+    0 16px 44px rgba(60, 40, 24, 0.12),
     inset 0 1px 0 rgba(255, 255, 255, 0.8);
   backdrop-filter: blur(18px) saturate(1.25);
   -webkit-backdrop-filter: blur(18px) saturate(1.25);
@@ -113,10 +113,10 @@ h2[id] {
   z-index: 30;
   min-width: 13.75rem;
   padding: 0.4rem;
-  background: rgba(234, 230, 242, 0.98);
-  border: 1px solid rgba(216, 208, 229, 0.95);
+  background: rgba(255, 252, 248, 0.98);
+  border: 1px solid rgba(233, 225, 216, 0.95);
   border-radius: 1rem;
-  box-shadow: 0 16px 40px rgba(42, 30, 61, 0.12);
+  box-shadow: 0 16px 40px rgba(60, 40, 24, 0.12);
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
@@ -148,7 +148,7 @@ h2[id] {
 
 .nav-work-item svg {
   flex: none;
-  color: #645E5A;
+  color: #8a8178;
 }
 
 .nav-work-item:hover,
@@ -187,8 +187,8 @@ h2[id] {
   margin-top: 0.2rem;
   padding: 0.35rem 0.15rem;
   pointer-events: auto;
-  background: rgba(234, 230, 242, 0.98);
-  border-color: rgba(216, 208, 229, 0.95);
+  background: rgba(255, 252, 248, 0.98);
+  border-color: rgba(233, 225, 216, 0.95);
 }
 
 .nav-work--sheet .nav-work-menu-inner {
@@ -209,9 +209,9 @@ h2[id] {
 
 .surface {
   background: #fff;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #e9e1d8;
   border-radius: 20px;
-  box-shadow: 0 10px 30px rgba(42, 30, 61, 0.045);
+  box-shadow: 0 10px 30px rgba(70, 48, 30, 0.045);
 }
 
 .teardown-kicker {
@@ -222,7 +222,7 @@ h2[id] {
 
 .teardown-kicker p {
   margin: 0;
-  color: #645E5A;
+  color: #716b65;
   font-size: 0.72rem;
   font-weight: 650;
   letter-spacing: 0.18em;
@@ -234,14 +234,14 @@ h2[id] {
   flex: 1;
   height: 2px;
   border-radius: 999px;
-  background: #7A5CF5;
+  background: #e98c76;
 }
 
 #teardowns-heading em {
   font-style: italic;
   padding: 0.02em 0.22em 0.08em;
   border-radius: 0.38em;
-  background: #E6E1FB;
+  background: #fde4d8;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
@@ -255,15 +255,15 @@ h2[id] {
 
 .teardown-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 36px rgba(42, 30, 61, 0.08);
+  box-shadow: 0 16px 36px rgba(70, 48, 30, 0.08);
 }
 
 .teardown-card--peach:hover {
-  border-color: #D8D0E5;
+  border-color: #f0c2b4;
 }
 
 .teardown-card--lavender:hover {
-  border-color: #D8D0E5;
+  border-color: #d4c6de;
 }
 
 .teardown-visual {
@@ -275,12 +275,12 @@ h2[id] {
   padding: 0;
   overflow: hidden;
   border: 0;
-  background: #E6E1FB;
+  background: #f7f1eb;
   cursor: zoom-in;
 }
 
 .teardown-visual:focus-visible {
-  outline: 2px solid #7A5CF5;
+  outline: 2px solid #e07a62;
   outline-offset: -3px;
 }
 
@@ -316,8 +316,8 @@ h2[id] {
   margin: 0;
   padding: 0.28rem 0.72rem;
   border-radius: 999px;
-  background: #E6E1FB;
-  color: #7A5CF5;
+  background: #fde3d4;
+  color: #e07a62;
   font-size: 0.78rem;
   font-weight: 650;
   letter-spacing: 0;
@@ -326,13 +326,13 @@ h2[id] {
 }
 
 .teardown-card--lavender .teardown-category {
-  background: #E6E1FB;
-  color: #7A5CF5;
+  background: #efe4f8;
+  color: #8a64b8;
 }
 
 .teardown-body h3 {
   margin: 0.7rem 0 0;
-  color: #2A1E3D;
+  color: #1f1a17;
   font-family: var(--font-serif);
   font-size: clamp(1.45rem, 1.8vw, 1.72rem);
   font-weight: 500;
@@ -341,7 +341,7 @@ h2[id] {
 
 .teardown-summary {
   margin: 0.75rem 0 0;
-  color: #645E5A;
+  color: #6f6762;
   font-size: 0.95rem;
   line-height: 1.6;
 }
@@ -354,8 +354,8 @@ h2[id] {
   margin: 1rem 0 0;
   padding: 0.62rem 0.9rem;
   border-radius: 999px;
-  background: #E6E1FB;
-  color: #7A5CF5;
+  background: #fde4d8;
+  color: #d46552;
   font-size: 0.9rem;
   font-weight: 650;
   line-height: 1.35;
@@ -376,18 +376,18 @@ h2[id] {
 
 .teardown-tags li {
   padding: 0.32rem 0.68rem;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #ead9cc;
   border-radius: 999px;
   background: #fff;
-  color: #645E5A;
+  color: #5e564f;
   font-size: 0.78rem;
   line-height: 1.3;
 }
 
 .teardown-card--lavender .teardown-tags li {
-  border-color: #D8D0E5;
+  border-color: #e3d6ef;
   background: #fff;
-  color: #645E5A;
+  color: #6d5a86;
 }
 
 .teardown-explore {
@@ -398,7 +398,7 @@ h2[id] {
   margin-top: auto;
   padding: 0.42rem 0 0;
   border: 0;
-  color: #7A5CF5;
+  color: #e07a62;
   font-size: 0.95rem;
   font-weight: 650;
   line-height: 1.2;
@@ -446,7 +446,7 @@ dialog.teardown-lightbox[open] {
 }
 
 dialog.teardown-lightbox::backdrop {
-  background: rgba(42, 30, 61, 0.72);
+  background: rgba(42, 30, 24, 0.72);
 }
 
 .teardown-lightbox-frame {
@@ -469,10 +469,10 @@ dialog.teardown-lightbox::backdrop {
   place-items: center;
   border: 0;
   border-radius: 999px;
-  background: #FFFFFF;
-  color: #2A1E3D;
+  background: #fffdfb;
+  color: #2c241f;
   cursor: pointer;
-  box-shadow: 0 8px 18px rgba(42, 30, 61, 0.16);
+  box-shadow: 0 8px 18px rgba(42, 30, 24, 0.16);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -523,40 +523,40 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .btn-primary {
-  background: #2A1E3D;
-  color: #ffffff;
-  box-shadow: 0 8px 20px rgba(42, 30, 61, 0.16);
+  background: #262421;
+  color: #faf7f2;
+  box-shadow: 0 8px 20px rgba(38, 36, 33, 0.16);
 }
 
 .btn-primary:hover {
-  background: #1B1228;
+  background: #3a3632;
 }
 
 .btn-secondary {
   background: rgba(255, 255, 255, 0.86);
-  color: #2A1E3D;
-  border-color: #D8D0E5;
+  color: #25231f;
+  border-color: #e4dbd1;
 }
 
 .btn-secondary:hover {
   background: #fff;
-  border-color: #D8D0E5;
+  border-color: #d9cfc4;
 }
 
 .btn-light {
   background: #fff;
-  color: #2A1E3D;
+  color: #262421;
 }
 
 .btn-light:hover {
-  background: #FFFFFF;
+  background: #fffaf6;
 }
 
 .field {
   width: 100%;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #e9e1d8;
   background: #fff;
-  color: #2A1E3D;
+  color: #25231f;
   border-radius: 12px;
   padding: 0.8rem 0.9rem;
   font: inherit;
@@ -564,12 +564,12 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .field::placeholder {
-  color: #645E5A;
+  color: #9a938c;
 }
 
 .field[aria-invalid="true"] {
-  border-color: #7A5CF5;
-  background: #FFFFFF;
+  border-color: #b84538;
+  background: #fff8f6;
 }
 
 .eyebrow {
@@ -577,7 +577,7 @@ dialog.teardown-lightbox::backdrop {
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #645E5A;
+  color: #716b65;
 }
 
 .hero-kicker {
@@ -954,7 +954,7 @@ dialog.teardown-lightbox::backdrop {
   width: 100%;
   overflow: visible;
   padding: 0.75rem 0 0.85rem;
-  background: #FFFFFF;
+  background: #fffdf9;
   border-block: 1px solid var(--color-line);
 }
 
@@ -1020,7 +1020,7 @@ dialog.teardown-lightbox::backdrop {
   gap: 0.65rem;
   height: 3.15rem;
   padding: 0 1.05rem;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #e9e1d8;
   border-radius: 999px;
   background: #fff;
   background-clip: border-box;
@@ -1056,8 +1056,8 @@ dialog.teardown-lightbox::backdrop {
   }
 
   .tool-pill:hover {
-    border-color: #D8D0E5;
-    background: #FFFFFF;
+    border-color: #ddd4ca;
+    background: #fffefb;
   }
 }
 
@@ -1139,7 +1139,7 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .medium-cover {
-  --medium-wash: #E6E1FB;
+  --medium-wash: #f6ddd2;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -1152,12 +1152,12 @@ dialog.teardown-lightbox::backdrop {
   background:
     linear-gradient(
       180deg,
-      color-mix(in srgb, var(--medium-wash) 40%, #FFFFFF) 0%,
-      #FFFFFF 46%
+      color-mix(in srgb, var(--medium-wash) 40%, #fffefb) 0%,
+      #fffefb 46%
     );
-  border: 1px solid #D8D0E5;
+  border: 1px solid #e9e1d8;
   border-radius: 24px;
-  box-shadow: 0 12px 28px rgba(42, 30, 61, 0.045);
+  box-shadow: 0 12px 28px rgba(70, 48, 30, 0.045);
 }
 
 .medium-cover::before {
@@ -1167,7 +1167,7 @@ dialog.teardown-lightbox::backdrop {
   right: 0;
   left: 0;
   height: 3px;
-  background: color-mix(in srgb, var(--medium-wash) 78%, #E6E1FB);
+  background: color-mix(in srgb, var(--medium-wash) 78%, #b39b8c);
 }
 
 .medium-cover-link {
@@ -1180,8 +1180,8 @@ dialog.teardown-lightbox::backdrop {
 .medium-cover-link:hover,
 .medium-cover-link:focus-visible {
   transform: translateY(-4px);
-  border-color: #D8D0E5;
-  box-shadow: 0 20px 42px rgba(42, 30, 61, 0.1);
+  border-color: #ddd4ca;
+  box-shadow: 0 20px 42px rgba(70, 48, 30, 0.1);
 }
 
 .medium-cover-masthead {
@@ -1190,7 +1190,7 @@ dialog.teardown-lightbox::backdrop {
   height: 2.85rem;
   margin: 0 0 1.2rem;
   padding: 0 0 1.1rem;
-  border-bottom: 1px solid #D8D0E5;
+  border-bottom: 1px solid #ebe3d9;
 }
 
 .medium-cover-masthead img {
@@ -1207,7 +1207,7 @@ dialog.teardown-lightbox::backdrop {
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.16em;
-  color: #645E5A;
+  color: #8a837c;
   font-variant-numeric: tabular-nums;
 }
 
@@ -1217,7 +1217,7 @@ dialog.teardown-lightbox::backdrop {
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #645E5A;
+  color: #716b65;
 }
 
 .medium-cover-title {
@@ -1227,27 +1227,27 @@ dialog.teardown-lightbox::backdrop {
   font-weight: 400;
   line-height: 1.14;
   letter-spacing: -0.03em;
-  color: #2A1E3D;
+  color: #25231f;
 }
 
 .medium-cover-description {
   margin: 0.95rem 0 0;
   font-size: 0.92rem;
   line-height: 1.65;
-  color: #645E5A;
+  color: #716b65;
 }
 
 .medium-cover-byline {
   margin: 1.15rem 0 0;
   font-size: 0.88rem;
-  color: #2A1E3D;
+  color: #25231f;
 }
 
 .medium-cover-meta {
   margin: 0.35rem 0 0;
   font-size: 0.75rem;
   line-height: 1.45;
-  color: #645E5A;
+  color: #8a837c;
 }
 
 .medium-cover-action {
@@ -1258,7 +1258,7 @@ dialog.teardown-lightbox::backdrop {
   padding-top: 1.7rem;
   font-size: 0.92rem;
   font-weight: 500;
-  color: #2A1E3D;
+  color: #25231f;
 }
 
 .medium-cover-action svg {
@@ -1273,7 +1273,7 @@ dialog.teardown-lightbox::backdrop {
 .medium-cover-note {
   margin: 0.45rem 0 0;
   font-size: 0.75rem;
-  color: #645E5A;
+  color: #8a837c;
 }
 
 .writing-grid--pair {
@@ -1315,17 +1315,17 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .case-showcase {
-  --case-wash: #E6E1FB;
-  --case-accent: #7A5CF5;
+  --case-wash: #f6ddd2;
+  --case-accent: #f07868;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   overflow: hidden;
   color: inherit;
   text-decoration: none;
-  background: #FFFFFF;
-  border: 1px solid #D8D0E5;
+  background: #fffefb;
+  border: 1px solid #e9e1d8;
   border-radius: 24px;
-  box-shadow: 0 12px 32px rgba(42, 30, 61, 0.05);
+  box-shadow: 0 12px 32px rgba(70, 48, 30, 0.05);
   transition:
     transform 300ms cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -1334,7 +1334,7 @@ dialog.teardown-lightbox::backdrop {
 .case-showcase:hover,
 .case-showcase:focus-visible {
   transform: translateY(-6px);
-  box-shadow: 0 22px 48px rgba(42, 30, 61, 0.12);
+  box-shadow: 0 22px 48px rgba(70, 48, 30, 0.12);
 }
 
 .has-view-cursor .case-showcase {
@@ -1360,9 +1360,9 @@ dialog.teardown-lightbox::backdrop {
   line-height: 1;
   color: #fff;
   white-space: nowrap;
-  background: #2A1E3D;
+  background: #141312;
   border-radius: 999px;
-  box-shadow: 0 10px 28px rgba(42, 30, 61, 0.22);
+  box-shadow: 0 10px 28px rgba(20, 19, 18, 0.22);
   opacity: 0;
   transform: translate(-50%, -50%) scale(0.86);
   transition:
@@ -1379,7 +1379,7 @@ dialog.teardown-lightbox::backdrop {
   flex: none;
   width: 0.5rem;
   height: 0.5rem;
-  background: #7A5CF5;
+  background: #f2683c;
   border-radius: 50%;
 }
 
@@ -1433,15 +1433,15 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .case-showcase--peach.case-showcase--photo .case-showcase-visual {
-  background: #E6E1FB;
+  background: #f4d4e4;
 }
 
 .case-showcase--lavender.case-showcase--photo .case-showcase-visual {
-  background: #D8D0E5;
+  background: #d9c6e8;
 }
 
 .case-showcase--sage.case-showcase--photo .case-showcase-visual {
-  background: #E6E1FB;
+  background: #f3e6d6;
 }
 
 .case-showcase:hover .case-showcase-visual-inner,
@@ -1491,19 +1491,19 @@ dialog.teardown-lightbox::backdrop {
   padding: 0.22rem 0;
   font-size: 0.82rem;
   line-height: 1.35;
-  color: #645E5A;
+  color: #716b65;
   text-decoration: none;
 }
 
 .case-toc-link:hover,
 .case-toc-link:focus-visible {
-  color: #2A1E3D;
+  color: #25231f;
 }
 
 .case-section + .case-section {
   margin-top: 3.25rem;
   padding-top: 2.4rem;
-  border-top: 1px solid #D8D0E5;
+  border-top: 1px solid #e9e1d8;
 }
 
 .case-table {
@@ -1519,7 +1519,7 @@ dialog.teardown-lightbox::backdrop {
   padding: 0.7rem 0.85rem;
   text-align: left;
   vertical-align: top;
-  border-bottom: 1px solid #D8D0E5;
+  border-bottom: 1px solid #efe6dc;
 }
 
 .case-table th {
@@ -1527,12 +1527,12 @@ dialog.teardown-lightbox::backdrop {
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #645E5A;
-  background: #EAE6F2;
+  color: #716b65;
+  background: #faf7f2;
 }
 
 .case-toc-mobile {
-  border: 1px solid #D8D0E5;
+  border: 1px solid #e9e1d8;
   border-radius: 16px;
   background: #fff;
   padding: 0.9rem 1rem;
@@ -1542,7 +1542,7 @@ dialog.teardown-lightbox::backdrop {
   cursor: pointer;
   font-size: 0.92rem;
   font-weight: 500;
-  color: #2A1E3D;
+  color: #25231f;
 }
 
 .case-toc-mobile ol {
@@ -1555,21 +1555,21 @@ dialog.teardown-lightbox::backdrop {
   display: block;
   padding: 0.35rem 0;
   font-size: 0.88rem;
-  color: #645E5A;
+  color: #716b65;
   text-decoration: none;
 }
 
 .case-section--emphasis {
   padding: 1.35rem 1.25rem 1.5rem;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #e7d3c8;
   border-radius: 24px;
-  background: #FFFFFF;
+  background: #fffdfb;
 }
 
 .case-chart {
   margin: 0.4rem 0;
   padding: 1rem 1rem 0.9rem;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #eadfd6;
   border-radius: 18px;
   background: #fff;
 }
@@ -1584,7 +1584,7 @@ dialog.teardown-lightbox::backdrop {
 .case-chart-title {
   font-family: var(--font-serif);
   font-size: 1.15rem;
-  color: #2A1E3D;
+  color: #25231f;
 }
 
 .case-kind {
@@ -1597,18 +1597,18 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .case-kind--research {
-  background: #E6E1FB;
-  color: #2A1E3D;
+  background: #f6ddd2;
+  color: #8a3a30;
 }
 
 .case-kind--hypothesis {
-  background: #E6E1FB;
-  color: #645E5A;
+  background: #efe7df;
+  color: #5c564f;
 }
 
 .case-kind--illustrative {
-  background: #E6E1FB;
-  color: #2A1E3D;
+  background: #f8efe6;
+  color: #8a3a30;
 }
 
 .case-bar-list,
@@ -1636,17 +1636,17 @@ dialog.teardown-lightbox::backdrop {
   margin-top: 0.35rem;
   overflow: hidden;
   border-radius: 999px;
-  background: #E6E1FB;
+  background: #f3ebe4;
 }
 
 .case-bar-fill {
   height: 100%;
   border-radius: inherit;
-  background: #D8D0E5;
+  background: #d7a394;
 }
 
 .case-bar-fill--highlight {
-  background: #7A5CF5;
+  background: #b84538;
 }
 
 .case-stack {
@@ -1655,15 +1655,15 @@ dialog.teardown-lightbox::backdrop {
   margin-top: 0.85rem;
   overflow: hidden;
   border-radius: 999px;
-  background: #E6E1FB;
+  background: #f3ebe4;
 }
 
 .case-stack span:nth-child(1) {
-  background: #7A5CF5;
+  background: #b84538;
 }
 
 .case-stack span:nth-child(2) {
-  background: #7A5CF5;
+  background: #e7b5a6;
 }
 
 .case-stack span:nth-child(3) {
@@ -1680,7 +1680,7 @@ dialog.teardown-lightbox::backdrop {
   margin: 0.55rem 0 0;
   font-size: 0.78rem;
   line-height: 1.45;
-  color: #645E5A;
+  color: #716b65;
 }
 
 .case-showcase-category {
@@ -1689,7 +1689,7 @@ dialog.teardown-lightbox::backdrop {
   font-weight: 500;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #645E5A;
+  color: #716b65;
 }
 
 .case-showcase-status {
@@ -1697,7 +1697,7 @@ dialog.teardown-lightbox::backdrop {
   font-size: 0.84rem;
   font-weight: 500;
   line-height: 1.35;
-  color: #7A5CF5;
+  color: #b84538;
 }
 
 .case-showcase-title {
@@ -1707,14 +1707,14 @@ dialog.teardown-lightbox::backdrop {
   font-weight: 400;
   line-height: 1.14;
   letter-spacing: -0.025em;
-  color: #2A1E3D;
+  color: #25231f;
 }
 
 .case-showcase-description {
   margin: 0.45rem 0 0;
   font-size: 0.95rem;
   line-height: 1.45;
-  color: #645E5A;
+  color: #716b65;
 }
 
 .case-showcase-tags {
@@ -1728,13 +1728,13 @@ dialog.teardown-lightbox::backdrop {
 
 .case-showcase-tags li {
   padding: 0.18rem 0.58rem;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #ece4db;
   border-radius: 999px;
-  background: #E6E1FB;
+  background: #f7f2eb;
   font-size: 0.74rem;
   font-weight: 500;
   line-height: 1.25;
-  color: #2A1E3D;
+  color: #25231f;
 }
 
 .case-showcase-cta {
@@ -1744,7 +1744,7 @@ dialog.teardown-lightbox::backdrop {
   margin-top: 0.1rem;
   font-size: 0.95rem;
   font-weight: 500;
-  color: #2A1E3D;
+  color: #25231f;
 }
 
 .case-showcase-arrow {
@@ -1752,7 +1752,7 @@ dialog.teardown-lightbox::backdrop {
   width: 2.15rem;
   height: 2.15rem;
   place-items: center;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #e9e1d8;
   border-radius: 999px;
   background: #fff;
   transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -1849,7 +1849,7 @@ dialog.teardown-lightbox::backdrop {
   align-items: center;
   gap: 0.65rem;
   margin: 0;
-  color: #7A5CF5;
+  color: #e98c76;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -1861,12 +1861,12 @@ dialog.teardown-lightbox::backdrop {
   width: 1.6rem;
   height: 2px;
   border-radius: 999px;
-  background: #7A5CF5;
+  background: #e98c76;
 }
 
 .study-intro-title {
   margin: 0.75rem 0 0;
-  color: #2A1E3D;
+  color: #29232b;
   font-size: clamp(2.15rem, 3.4vw, 2.9rem);
   font-weight: 400;
   line-height: 1.08;
@@ -1876,7 +1876,7 @@ dialog.teardown-lightbox::backdrop {
 .study-intro-lead {
   max-width: 36rem;
   margin: 0.6rem 0 0;
-  color: #3E3650;
+  color: #4a433e;
   font-size: 1.02rem;
   line-height: 1.5;
 }
@@ -1887,11 +1887,11 @@ dialog.teardown-lightbox::backdrop {
   flex-direction: column;
   height: 100%;
   overflow: hidden;
-  color: #2A1E3D;
+  color: #29232b;
   background: #ffffff;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #f0e4dc;
   border-radius: 1rem;
-  box-shadow: 0 8px 22px rgba(42, 30, 61, 0.06);
+  box-shadow: 0 8px 22px rgba(41, 35, 43, 0.05);
   transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
@@ -1930,18 +1930,18 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .study-card-category--peach {
-  background: #E6E1FB;
-  color: #2A1E3D;
+  background: #f6ddd2;
+  color: #8f4a3a;
 }
 
 .study-card-category--lavender {
-  background: #E6E1FB;
-  color: #2A1E3D;
+  background: #e6dfec;
+  color: #29232b;
 }
 
 .study-card-title {
   margin: 0.75rem 0 0;
-  color: #2A1E3D;
+  color: #29232b;
   font-family: var(--font-serif);
   font-size: 1.55rem;
   font-weight: 400;
@@ -1951,7 +1951,7 @@ dialog.teardown-lightbox::backdrop {
 
 .study-card-desc {
   margin: 0.4rem 0 0;
-  color: #3E3650;
+  color: #4a433e;
   font-size: 0.92rem;
   line-height: 1.45;
 }
@@ -1971,18 +1971,18 @@ dialog.teardown-lightbox::backdrop {
   align-items: flex-start;
   gap: 0.12rem;
   min-width: 0;
-  color: #7A5CF5;
+  color: #e98c76;
 }
 
 .study-card-highlights strong {
-  color: #2A1E3D;
+  color: #29232b;
   font-size: 0.92rem;
   font-weight: 650;
   line-height: 1.2;
 }
 
 .study-card-highlights span {
-  color: #645E5A;
+  color: #716b65;
   font-size: 0.68rem;
   font-weight: 500;
   line-height: 1.25;
@@ -2008,19 +2008,19 @@ dialog.teardown-lightbox::backdrop {
   font-weight: 650;
   line-height: 1.2;
   text-decoration: none;
-  background: #2A1E3D;
+  background: #e98c76;
   border-radius: 999px;
   transition: background-color 160ms ease;
 }
 
 .study-card-cta:hover,
 .study-card-cta:focus-visible {
-  background: #1B1228;
+  background: #d97862;
 }
 
 .study-card-cta:focus-visible,
 .study-card-notion:focus-visible {
-  outline: 2px solid #2A1E3D;
+  outline: 2px solid #29232b;
   outline-offset: 3px;
 }
 
@@ -2028,7 +2028,7 @@ dialog.teardown-lightbox::backdrop {
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
-  color: #7A5CF5;
+  color: #716b65;
   font-size: 0.8rem;
   font-weight: 600;
   text-decoration: underline;
@@ -2037,7 +2037,7 @@ dialog.teardown-lightbox::backdrop {
 
 .study-card-notion:hover,
 .study-card-notion:focus-visible {
-  color: #2A1E3D;
+  color: #29232b;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2093,7 +2093,7 @@ dialog.teardown-lightbox::backdrop {
   z-index: 0;
   pointer-events: none;
   border-radius: 24px;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #e4dbd1;
   transform-style: preserve-3d;
   transition:
     inset 320ms cubic-bezier(0.22, 1, 0.36, 1),
@@ -2102,15 +2102,15 @@ dialog.teardown-lightbox::backdrop {
 
 .prd-doc-sheet--rear {
   inset: 8px -8px -10px 8px;
-  background: #D8D0E5;
+  background: #e8e0d6;
   transform: translateZ(-18px);
-  box-shadow: 0 10px 22px rgba(42, 30, 61, 0.04);
+  box-shadow: 0 10px 22px rgba(70, 48, 30, 0.04);
 }
 
 .prd-doc-sheet--mid {
   inset: 4px -4px -5px 4px;
-  background: #E6E1FB;
-  border-color: color-mix(in srgb, var(--prd-accent) 22%, #D8D0E5);
+  background: #f3ece4;
+  border-color: color-mix(in srgb, var(--prd-accent) 22%, #e4dbd1);
   transform: translateZ(-9px);
 }
 
@@ -2139,12 +2139,12 @@ dialog.teardown-lightbox::backdrop {
   text-decoration: none;
   color: inherit;
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0) 62%, #FFFFFF 92%),
-    #FFFFFF;
-  border: 1px solid #D8D0E5;
+    linear-gradient(180deg, rgba(255, 255, 255, 0) 62%, #fffefb 92%),
+    #fffefb;
+  border: 1px solid #e7ddd3;
   border-radius: 24px;
   box-shadow:
-    0 14px 34px rgba(42, 30, 61, 0.07),
+    0 14px 34px rgba(70, 48, 30, 0.07),
     inset 0 1px 0 rgba(255, 255, 255, 0.9);
   transform: translateZ(0);
   transition: box-shadow 300ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -2180,7 +2180,7 @@ dialog.teardown-lightbox::backdrop {
   justify-content: space-between;
   gap: 0.75rem;
   padding-bottom: 1rem;
-  border-bottom: 1px solid #D8D0E5;
+  border-bottom: 1px solid #efe6dc;
 }
 
 .prd-doc-category {
@@ -2195,7 +2195,7 @@ dialog.teardown-lightbox::backdrop {
 .prd-doc-type {
   margin: 0.3rem 0 0;
   font-size: 0.72rem;
-  color: #645E5A;
+  color: #8a837c;
 }
 
 .prd-doc-mark {
@@ -2238,12 +2238,12 @@ dialog.teardown-lightbox::backdrop {
 
 .prd-doc-tags li {
   padding: 0.22rem 0.5rem;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #eee4da;
   border-radius: 4px;
   font-size: 0.66rem;
   letter-spacing: 0.04em;
-  color: #645E5A;
-  background: rgba(234, 230, 242, 0.7);
+  color: #716b65;
+  background: rgba(250, 247, 242, 0.7);
 }
 
 .prd-doc-footer {
@@ -2253,7 +2253,7 @@ dialog.teardown-lightbox::backdrop {
   gap: 0.75rem;
   margin-top: 1.15rem;
   padding-top: 0.95rem;
-  border-top: 1px solid #D8D0E5;
+  border-top: 1px solid #efe6dc;
 }
 
 .prd-doc-pdf {
@@ -2261,7 +2261,7 @@ dialog.teardown-lightbox::backdrop {
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #645E5A;
+  color: #8a837c;
 }
 
 .prd-doc-action {
@@ -2285,8 +2285,8 @@ dialog.teardown-lightbox::backdrop {
 .prd-doc:focus-within .prd-doc-paper,
 .prd-doc.is-tilting .prd-doc-paper {
   box-shadow:
-    0 24px 48px rgba(42, 30, 61, 0.14),
-    0 8px 18px rgba(42, 30, 61, 0.06),
+    0 24px 48px rgba(70, 48, 30, 0.14),
+    0 8px 18px rgba(70, 48, 30, 0.06),
     inset 0 1px 0 rgba(255, 255, 255, 0.95);
 }
 
@@ -2326,7 +2326,7 @@ dialog.teardown-lightbox::backdrop {
 
   .prd-doc:active .prd-doc-paper {
     box-shadow:
-      0 18px 36px rgba(42, 30, 61, 0.11),
+      0 18px 36px rgba(70, 48, 30, 0.11),
       inset 0 1px 0 rgba(255, 255, 255, 0.95);
   }
 }
@@ -2354,7 +2354,11 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .hero-wash {
-  background: #EAE6F2;
+  background:
+    radial-gradient(820px 480px at 86% 18%, rgba(239, 185, 176, 0.55), transparent 62%),
+    radial-gradient(640px 420px at 68% 88%, rgba(246, 221, 210, 0.85), transparent 60%),
+    radial-gradient(420px 280px at 12% 0%, rgba(200, 216, 193, 0.28), transparent 70%),
+    #faf7f2;
 }
 
 .hero-wash::after {
@@ -2365,10 +2369,10 @@ dialog.teardown-lightbox::backdrop {
   pointer-events: none;
   background: linear-gradient(
     180deg,
-    #EAE6F2 0%,
-    #EAE6F2 52%,
-    rgba(234, 230, 242, 0.72) 64%,
-    rgba(234, 230, 242, 0.18) 78%,
+    #faf7f2 0%,
+    #faf7f2 52%,
+    rgba(250, 247, 242, 0.72) 64%,
+    rgba(250, 247, 242, 0.18) 78%,
     transparent 90%
   );
 }
@@ -2377,10 +2381,10 @@ dialog.teardown-lightbox::backdrop {
   .hero-wash::after {
     background: linear-gradient(
       90deg,
-      #EAE6F2 0%,
-      rgba(234, 230, 242, 0.88) 22%,
-      rgba(234, 230, 242, 0.45) 38%,
-      rgba(234, 230, 242, 0.12) 50%,
+      #faf7f2 0%,
+      rgba(250, 247, 242, 0.88) 22%,
+      rgba(250, 247, 242, 0.45) 38%,
+      rgba(250, 247, 242, 0.12) 50%,
       transparent 62%
     );
   }
@@ -2389,7 +2393,7 @@ dialog.teardown-lightbox::backdrop {
 .farewell {
   position: relative;
   overflow: hidden;
-  background: #EAE6F2;
+  background: #faf7f2;
 }
 
 .farewell-art {
@@ -2541,7 +2545,7 @@ dialog.teardown-lightbox::backdrop {
   color: #fff;
   white-space: nowrap;
   pointer-events: none;
-  background: #2A1E3D;
+  background: #262421;
   border-radius: 7px;
   opacity: 0;
   transform: translate(-50%, 4px);
@@ -2558,9 +2562,9 @@ dialog.teardown-lightbox::backdrop {
 .credit-strip {
   width: 100%;
   padding: 0.7rem 1.25rem;
-  color: #ffffff;
+  color: #faf7f2;
   text-align: center;
-  background: #2A1E3D;
+  background: #262421;
 }
 
 .credit-strip p {
@@ -2681,13 +2685,16 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .contact-wash {
-  background: #EAE6F2;
+  background:
+    radial-gradient(700px 320px at 10% 0%, rgba(246, 221, 210, 0.9), transparent 60%),
+    radial-gradient(640px 360px at 90% 100%, rgba(239, 185, 176, 0.7), transparent 62%),
+    linear-gradient(180deg, #faf7f2 0%, #f7efe8 100%);
 }
 
 .journey-about,
 .journey-goal {
-  background: #EAE6F2;
-  color: #2A1E3D;
+  background: #fffaf7;
+  color: #49372f;
 }
 
 .journey-about {
@@ -2707,7 +2714,7 @@ dialog.teardown-lightbox::backdrop {
 
 .journey-about-kicker {
   margin: 0;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: 0.78rem;
   font-weight: 650;
   letter-spacing: 0.16em;
@@ -2719,13 +2726,13 @@ dialog.teardown-lightbox::backdrop {
   flex: 1;
   height: 2px;
   border-radius: 999px;
-  background: #7A5CF5;
+  background: #e98c76;
 }
 
 .journey-heading {
   margin: 0;
   max-width: 16em;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: clamp(2.15rem, 4.2vw, 3.15rem);
   line-height: 1.08;
 }
@@ -2762,7 +2769,7 @@ dialog.teardown-lightbox::backdrop {
   bottom: -1rem;
   left: 50%;
   height: 1rem;
-  border-left: 2px dotted #D8D0E5;
+  border-left: 2px dotted #e8c2b4;
 }
 
 .journey-milestone {
@@ -2775,18 +2782,18 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .journey-milestone--peach {
-  background: #E6E1FB;
-  color: #7A5CF5;
+  background: #fceae4;
+  color: #e98c76;
 }
 
 .journey-milestone--cream {
-  background: #FFFFFF;
-  color: #2A1E3D;
+  background: #fff5e5;
+  color: #d7a84a;
 }
 
 .journey-milestone--lavender {
-  background: #E6E1FB;
-  color: #2A1E3D;
+  background: #f5ecf8;
+  color: #b995ce;
 }
 
 .journey-copy {
@@ -2809,7 +2816,7 @@ dialog.teardown-lightbox::backdrop {
   place-items: center;
   border: 1.5px solid currentColor;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 250, 247, 0.55);
   font-size: 0.64rem;
   font-weight: 650;
   letter-spacing: 0.02em;
@@ -2828,7 +2835,7 @@ dialog.teardown-lightbox::backdrop {
   grid-column: 1;
   grid-row: 2;
   margin: 0 0 0.45rem;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: clamp(1.6rem, 2.1vw, 1.95rem);
   line-height: 1.12;
 }
@@ -2889,7 +2896,7 @@ dialog.teardown-lightbox::backdrop {
 
 .journey-credential-program {
   margin: 0;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: 0.92rem;
   font-weight: 600;
   line-height: 1.35;
@@ -2906,7 +2913,7 @@ dialog.teardown-lightbox::backdrop {
   gap: 1rem;
   padding: 1.35rem 1.2rem 1.45rem;
   border-radius: 1.8rem;
-  background: #E6E1FB;
+  background: #fde8e1;
 }
 
 .journey-goal-art {
@@ -2915,7 +2922,7 @@ dialog.teardown-lightbox::backdrop {
   height: 11.5rem;
   place-items: center;
   border-radius: 48% 52% 46% 54% / 46% 42% 58% 54%;
-  background: #E6E1FB;
+  background: #f3e7f8;
 }
 
 .journey-goal-art svg {
@@ -2927,12 +2934,12 @@ dialog.teardown-lightbox::backdrop {
   width: 2.6rem;
   height: 2px;
   border-radius: 999px;
-  background: #7A5CF5;
+  background: #e98c76;
 }
 
 .journey-goal-copy h2 {
   margin: 0;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: clamp(1.85rem, 3.2vw, 2.7rem);
   line-height: 1.12;
 }
@@ -3251,7 +3258,7 @@ dialog.teardown-lightbox::backdrop {
   font-size: 0.9375rem;
   font-weight: 500;
   line-height: 1.35;
-  color: #645E5A;
+  color: #5c564f;
 }
 
 .journey-logo {
@@ -3279,7 +3286,7 @@ dialog.teardown-lightbox::backdrop {
   font-size: 1.25rem;
   font-weight: 500;
   line-height: 1.35;
-  color: #2A1E3D;
+  color: #3a3632;
 }
 
 .journey-desc {
@@ -3302,7 +3309,7 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .journey-partner-plus {
-  color: #645E5A;
+  color: #9a938c;
 }
 
 .journey-partner-logo {
@@ -3336,7 +3343,7 @@ dialog.teardown-lightbox::backdrop {
   font-variant-numeric: tabular-nums;
   line-height: 1.3;
   color: #4a4540;
-  background: #E6E1FB;
+  background: #efe9e1;
   border-radius: 999px;
 }
 
@@ -3380,7 +3387,7 @@ dialog.teardown-lightbox::backdrop {
 .journey-row:hover .journey-chevron {
   color: var(--color-ink);
   background: #fff;
-  border-color: #D8D0E5;
+  border-color: #d9cfc4;
 }
 
 .journey-entry.is-open .journey-chevron svg {
@@ -3412,7 +3419,7 @@ dialog.teardown-lightbox::backdrop {
 .journey-details {
   margin: 0 0 1.25rem;
   padding: 1.35rem 1.15rem;
-  background: #FFFFFF;
+  background: #f4efe8;
   border-radius: 16px;
 }
 
@@ -3474,14 +3481,14 @@ dialog.teardown-lightbox::backdrop {
   font-size: 0.76rem;
   line-height: 1.2;
   color: var(--color-ink);
-  background: #FFFFFF;
+  background: #fffdf9;
   border: 1px solid var(--color-line);
   border-radius: 999px;
 }
 
 .journey-translate {
   padding: 1.2rem 1.15rem 0.35rem;
-  background: #FFFFFF;
+  background: #fffdf9;
   border: 1px solid var(--color-line);
   border-radius: 14px;
 }
@@ -3511,7 +3518,7 @@ dialog.teardown-lightbox::backdrop {
   display: grid;
   gap: 0.15rem;
   padding: 0.75rem 0;
-  border-top: 1px solid #D8D0E5;
+  border-top: 1px solid #efe8df;
 }
 
 .journey-translate-row dt {
@@ -3535,7 +3542,7 @@ dialog.teardown-lightbox::backdrop {
   left: 0;
   font-family: var(--font-sans);
   font-size: 0.85rem;
-  color: #D8D0E5;
+  color: #c9b9ab;
   content: "→";
 }
 
@@ -3587,13 +3594,13 @@ dialog.teardown-lightbox::backdrop {
 .journey-tier--school {
   margin: 0.85rem 0 0 0.3rem;
   padding: 0.35rem 0 0.35rem 1rem;
-  border-left: 2px solid #D8D0E5;
+  border-left: 2px solid #e8d6c9;
 }
 
 .journey-tier--partner {
   margin-top: 0.9rem;
   padding-top: 0.9rem;
-  border-top: 1px dashed #D8D0E5;
+  border-top: 1px dashed #ddd2c6;
 }
 
 .journey-tier-logo {
@@ -3615,7 +3622,7 @@ dialog.teardown-lightbox::backdrop {
   gap: 1rem;
   margin: 1.25rem 0 0;
   padding-top: 1rem;
-  border-top: 1px solid #D8D0E5;
+  border-top: 1px solid #e6ddd3;
 }
 
 .journey-facts dt {
@@ -3643,7 +3650,7 @@ dialog.teardown-lightbox::backdrop {
   font-size: 0.76rem;
   line-height: 1.55;
   color: var(--color-muted);
-  border-top: 1px dashed #D8D0E5;
+  border-top: 1px dashed #ddd2c6;
 }
 
 @media (max-width: 767.98px) {
@@ -3718,7 +3725,7 @@ dialog.teardown-lightbox::backdrop {
     padding: 1.15rem 0;
     background: transparent;
     border-radius: 0;
-    border-top: 1px solid #D8D0E5;
+    border-top: 1px solid #eadfd4;
   }
 
   .journey-translate {
@@ -3805,7 +3812,7 @@ dialog.teardown-lightbox::backdrop {
     font-size: 0.64rem;
     font-weight: 600;
     letter-spacing: 0.14em;
-    color: #645E5A;
+    color: #9a938c;
     text-transform: uppercase;
   }
 
@@ -3899,12 +3906,12 @@ dialog.teardown-lightbox::backdrop {
   z-index: 60;
   width: min(25rem, calc(100vw - 2rem));
   padding: 0.45rem;
-  background: #FFFFFF;
+  background: #fffefb;
   border: 1px solid var(--color-line);
   border-radius: 18px;
   box-shadow:
-    0 24px 60px rgba(42, 30, 61, 0.16),
-    0 4px 14px rgba(42, 30, 61, 0.06);
+    0 24px 60px rgba(60, 40, 24, 0.16),
+    0 4px 14px rgba(60, 40, 24, 0.06);
   transform-origin: top left;
   outline: none;
 }
@@ -3937,7 +3944,7 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .contact-list li + li {
-  border-top: 1px solid #D8D0E5;
+  border-top: 1px solid #f1eae2;
 }
 
 .contact-row {
@@ -3960,7 +3967,7 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .contact-row:hover {
-  background: #FFFFFF;
+  background: #f8f2eb;
 }
 
 .contact-row:focus-visible {
@@ -4055,7 +4062,7 @@ a.contact-row:focus-visible .contact-row-action svg {
 .contact-resume-wrap {
   margin-top: 0.4rem;
   padding: 0.75rem 0.3rem 0.3rem;
-  border-top: 1px solid #D8D0E5;
+  border-top: 1px solid #f1eae2;
 }
 
 .contact-resume {
@@ -4072,7 +4079,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   color: #fff;
   text-decoration: none;
   cursor: pointer;
-  background: linear-gradient(180deg, #7A5CF5 0%, var(--color-coral-deep) 100%);
+  background: linear-gradient(180deg, #c45449 0%, var(--color-coral-deep) 100%);
   border: 0;
   border-radius: 12px;
   box-shadow:
@@ -4134,7 +4141,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   overflow-y: auto;
   overscroll-behavior: contain;
   padding: 0.5rem 1rem calc(1.1rem + env(safe-area-inset-bottom, 0px));
-  background: #FFFFFF;
+  background: #fffefb;
   border-radius: 24px 24px 0 0;
   box-shadow: 0 -18px 50px rgba(30, 20, 12, 0.18);
   outline: none;
@@ -4161,7 +4168,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   width: 2.6rem;
   height: 0.3rem;
   margin: 0.25rem auto 0.9rem;
-  background: #D8D0E5;
+  background: #ddd3c8;
   border-radius: 999px;
 }
 
@@ -4273,8 +4280,8 @@ a.contact-row:focus-visible .contact-row-action svg {
 }
 
 .foundation {
-  background: #EAE6F2;
-  color: #2A1E3D;
+  background: #fffdfb;
+  color: #49372f;
   padding: 4.75rem 0 5rem;
 }
 
@@ -4291,7 +4298,7 @@ a.contact-row:focus-visible .contact-row-action svg {
 
 .foundation-kicker p {
   margin: 0;
-  color: #7A5CF5;
+  color: #e98c76;
   font-size: 0.78rem;
   font-weight: 650;
   letter-spacing: 0.16em;
@@ -4303,12 +4310,12 @@ a.contact-row:focus-visible .contact-row-action svg {
   flex: 1;
   height: 2px;
   border-radius: 999px;
-  background: #7A5CF5;
+  background: #e98c76;
 }
 
 .foundation-heading {
   margin: 0 0 1.35rem;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: clamp(2.15rem, 4vw, 3.05rem);
   line-height: 1.08;
 }
@@ -4319,9 +4326,9 @@ a.contact-row:focus-visible .contact-row-action svg {
   grid-template-columns: 1fr;
   gap: 1rem;
   padding: 0.85rem;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #f0e6df;
   border-radius: 1.7rem;
-  background: #FFFFFF;
+  background: #fffaf7;
 }
 
 .foundation-spark {
@@ -4341,12 +4348,12 @@ a.contact-row:focus-visible .contact-row-action svg {
 .foundation-side {
   padding: 1.35rem 1.15rem 1.15rem;
   border-radius: 1.25rem;
-  background: #FFFFFF;
+  background: #fdf3ee;
 }
 
 .foundation-company {
   margin: 0;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: clamp(1.8rem, 2.4vw, 2.15rem);
   line-height: 1.1;
   text-align: center;
@@ -4378,14 +4385,14 @@ a.contact-row:focus-visible .contact-row-action svg {
   gap: 0.65rem;
   margin-top: 0.85rem;
   padding-top: 0.85rem;
-  border-top: 1px solid #D8D0E5;
+  border-top: 1px solid #f0e6df;
 }
 
 .foundation-role-meta > svg {
   width: 1rem;
   height: 1rem;
   margin-top: 0.15rem;
-  color: #7A5CF5;
+  color: #e98c76;
   flex: none;
 }
 
@@ -4396,7 +4403,7 @@ a.contact-row:focus-visible .contact-row-action svg {
 }
 
 .foundation-role-name {
-  color: #2A1E3D;
+  color: #49372f;
   font-size: 0.98rem;
   font-weight: 650;
   line-height: 1.35;
@@ -4431,7 +4438,7 @@ a.contact-row:focus-visible .contact-row-action svg {
 
 .foundation-role-title {
   margin: 0;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: clamp(1.55rem, 2.2vw, 1.9rem);
   line-height: 1.2;
 }
@@ -4467,12 +4474,12 @@ a.contact-row:focus-visible .contact-row-action svg {
   width: 0.38rem;
   height: 0.38rem;
   border-radius: 999px;
-  background: #7A5CF5;
+  background: #e98c76;
 }
 
 .foundation-duties h4 {
   margin: 0;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: 1rem;
   font-weight: 650;
   line-height: 1.35;
@@ -4492,7 +4499,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   gap: 0.55rem 0.7rem;
   margin-top: 1.05rem;
   padding-top: 0.9rem;
-  border-top: 1px solid #D8D0E5;
+  border-top: 1px solid #f0e6df;
 }
 
 .foundation-skills p {
@@ -4510,7 +4517,7 @@ a.contact-row:focus-visible .contact-row-action svg {
 .foundation-skills p svg {
   width: 0.85rem;
   height: 0.85rem;
-  color: #7A5CF5;
+  color: #e98c76;
 }
 
 .foundation-skills ul {
@@ -4525,20 +4532,20 @@ a.contact-row:focus-visible .contact-row-action svg {
 .foundation-skills li {
   padding: 0.28rem 0.65rem;
   border-radius: 999px;
-  background: #E6E1FB;
-  color: #2A1E3D;
+  background: #f8eef4;
+  color: #6d5a78;
   font-size: 0.82rem;
   font-weight: 600;
 }
 
 .foundation-skills li:nth-child(2) {
-  background: #E6E1FB;
-  color: #7A5CF5;
+  background: #fdeee6;
+  color: #a15b4c;
 }
 
 .foundation-skills li:nth-child(3) {
-  background: #FFFFFF;
-  color: #2A1E3D;
+  background: #fff6e4;
+  color: #8a6840;
 }
 
 .foundation-skills li:nth-child(4) {
@@ -4547,13 +4554,13 @@ a.contact-row:focus-visible .contact-row-action svg {
 }
 
 .foundation-skills li:nth-child(5) {
-  background: #E6E1FB;
+  background: #f4eef8;
   color: #6d5684;
 }
 
 .foundation-aside-title {
   margin: 0;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: clamp(1.55rem, 2.2vw, 1.85rem);
   line-height: 1.15;
 }
@@ -4571,7 +4578,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   gap: 0.45rem;
   align-items: center;
   padding: 0.65rem 0;
-  border-top: 1px solid #D8D0E5;
+  border-top: 1px solid #f0e6df;
 }
 
 .foundation-qual:first-child {
@@ -4581,7 +4588,7 @@ a.contact-row:focus-visible .contact-row-action svg {
 
 .foundation-qual h3 {
   margin: 0 0 0.28rem;
-  color: #2A1E3D;
+  color: #49372f;
   font-size: 1.12rem;
   font-weight: 680;
   line-height: 1.35;
@@ -4600,8 +4607,8 @@ a.contact-row:focus-visible .contact-row-action svg {
   margin: 0;
   padding: 0.18rem 0.55rem;
   border-radius: 999px;
-  background: #E6E1FB;
-  color: #7A5CF5;
+  background: #fbe9e2;
+  color: #c56b58;
   font-size: 0.78rem;
   font-weight: 650;
 }
@@ -4717,19 +4724,19 @@ a.contact-row:focus-visible .contact-row-action svg {
 
 .edu-card {
   min-width: 0;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #f3e6de;
   border-radius: 1.15rem;
-  background: #FFFFFF;
-  box-shadow: 0 8px 22px rgba(42, 30, 61, 0.05);
+  background: #fff7f3;
+  box-shadow: 0 8px 22px rgba(90, 58, 42, 0.04);
 }
 
 .edu-card--lavender {
-  border-color: #D8D0E5;
-  background: #FFFFFF;
+  border-color: #eadff0;
+  background: #f7f2fb;
 }
 
 .edu-card.is-open {
-  box-shadow: 0 12px 28px rgba(42, 30, 61, 0.07);
+  box-shadow: 0 12px 28px rgba(90, 58, 42, 0.07);
 }
 
 .edu-card-heading {
@@ -4757,7 +4764,7 @@ a.contact-row:focus-visible .contact-row-action svg {
 }
 
 .edu-card-toggle:focus-visible {
-  outline: 2px solid #7A5CF5;
+  outline: 2px solid #e98c76;
   outline-offset: 3px;
 }
 
@@ -4813,14 +4820,14 @@ a.contact-row:focus-visible .contact-row-action svg {
 .edu-logo-rule {
   width: 1px;
   height: 2.6rem;
-  background: #D8D0E5;
+  background: #d9cdc6;
   flex: none;
 }
 
 .edu-title {
   display: block;
   min-height: 2.7em;
-  color: #2A1E3D;
+  color: #2c241f;
   font-size: 1.02rem;
   font-weight: 680;
   line-height: 1.35;
@@ -4851,8 +4858,8 @@ a.contact-row:focus-visible .contact-row-action svg {
 }
 
 .edu-date {
-  background: #E6E1FB;
-  color: #7A5CF5;
+  background: #fbe8e1;
+  color: #c56b58;
 }
 
 .edu-date svg {
@@ -4873,10 +4880,10 @@ a.contact-row:focus-visible .contact-row-action svg {
   width: 1.7rem;
   height: 1.7rem;
   place-items: center;
-  border: 1px solid #D8D0E5;
+  border: 1px solid #eadfd8;
   border-radius: 999px;
   background: #fff;
-  color: #7A5CF5;
+  color: #d07a68;
   transition: transform 240ms ease;
 }
 
@@ -4896,7 +4903,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   display: block;
   max-height: 0;
   overflow: hidden;
-  color: #645E5A;
+  color: #6f6762;
   font-size: 0.92rem;
   font-weight: 450;
   line-height: 1.5;
@@ -4943,8 +4950,8 @@ a.contact-row:focus-visible .contact-row-action svg {
   max-width: 40rem;
   min-width: 0;
   padding: 1.15rem 0.4rem 1.15rem 1.05rem;
-  border-left: 2px solid #7A5CF5;
-  background: #FFFFFF;
+  border-left: 2px solid #c4b3dc;
+  background: #fbf7f2;
 }
 
 .study-signature-name {
