@@ -69,11 +69,12 @@ function DeskScene() {
 
 const academicCards = [
   {
-    id: "srm",
+    id: "bitsom",
     tone: "peach",
-    title: "Bachelor's Degree (UG)",
-    dates: "2018 – 2021",
-    copy: "Built a strong foundation in computer science and core technology concepts.",
+    title: "Product Management with Generative & Agentic AI",
+    dates: "Jan 2026 – Nov 2026",
+    status: "Completed",
+    copy: "A hands-on, industry-focused program on product management with GenAI and Agentic AI.",
   },
   {
     id: "anna",
@@ -83,12 +84,11 @@ const academicCards = [
     copy: "Deepened my technical expertise and problem-solving skills with a focus on real-world applications.",
   },
   {
-    id: "bitsom",
+    id: "srm",
     tone: "peach",
-    title: "Product Management with Generative & Agentic AI",
-    dates: "Jan 2026 – Nov 2026",
-    status: "Completed",
-    copy: "A hands-on, industry-focused program on product management with GenAI and Agentic AI.",
+    title: "Bachelor's Degree (UG)",
+    dates: "2018 – 2021",
+    copy: "Built a strong foundation in computer science and core technology concepts.",
   },
 ] as const
 
