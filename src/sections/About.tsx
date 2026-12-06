@@ -43,32 +43,6 @@ const marks = {
   lavender: BooksMark,
 }
 
-function JourneyPath() {
-  return (
-    <svg className="journey-path" viewBox="0 0 1100 72" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-      <defs>
-        <linearGradient id="journey-stroke" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stopColor="#E98C76" />
-          <stop offset="48%" stopColor="#EFC56D" />
-          <stop offset="100%" stopColor="#B995CE" />
-        </linearGradient>
-      </defs>
-      <path
-        className="journey-path-line"
-        d="M28 46 C 100 46, 130 26, 184 40 S 340 64, 420 44 S 490 20, 550 38 S 690 62, 780 40 S 850 18, 916 36 S 1000 54, 1072 38"
-        fill="none"
-        stroke="url(#journey-stroke)"
-        strokeWidth="2.4"
-        strokeLinecap="round"
-        strokeDasharray="2 10"
-      />
-      <circle cx="184" cy="40" r="8" fill="#fffaf7" stroke="#E98C76" strokeWidth="2.6" />
-      <circle cx="550" cy="38" r="8" fill="#fffaf7" stroke="#EFC56D" strokeWidth="2.6" />
-      <circle cx="916" cy="36" r="8" fill="#fffaf7" stroke="#B995CE" strokeWidth="2.6" />
-    </svg>
-  )
-}
-
 export function About() {
   return (
     <>
@@ -124,7 +98,6 @@ export function About() {
                 )
               })}
             </div>
-            <JourneyPath />
           </div>
         </div>
       </section>

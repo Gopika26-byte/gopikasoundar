@@ -2737,13 +2737,6 @@ dialog.teardown-lightbox::backdrop {
   margin-top: 2.1rem;
 }
 
-.journey-path {
-  display: none;
-  width: 100%;
-  height: auto;
-  margin-top: 0.35rem;
-}
-
 .journey-milestones {
   display: flex;
   flex-direction: column;
@@ -2909,14 +2902,6 @@ dialog.teardown-lightbox::backdrop {
     padding-top: 5rem;
   }
 
-  .journey-path {
-    display: block;
-  }
-
-  .journey-path-line {
-    animation: journey-draw 1.8s cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-
   .journey-milestones {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2943,20 +2928,7 @@ dialog.teardown-lightbox::backdrop {
   }
 }
 
-@keyframes journey-draw {
-  from {
-    stroke-dashoffset: 280;
-  }
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .journey-path-line {
-    animation: none;
-  }
-
   .journey-milestone:hover .journey-mark {
     transform: none;
   }
