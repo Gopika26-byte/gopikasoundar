@@ -1,10 +1,10 @@
 import type { Tone } from "../data/site"
 
 export const studyTones: Record<Tone, { wash: string; ink: string; accent: string; paper: string }> = {
-  peach: { wash: "#F6DDD2", ink: "#8C4A3A", accent: "#F07868", paper: "#FFF9F5" },
-  sage: { wash: "#E4EFE0", ink: "#3D5A46", accent: "#8AA884", paper: "#F7FBF6" },
-  lavender: { wash: "#E6DFEC", ink: "#5C4E68", accent: "#C4B3D4", paper: "#FBF8FD" },
-  sunset: { wash: "#F8E3DC", ink: "#8C4A3A", accent: "#EFB9B0", paper: "#FFF8F5" },
+  peach: { wash: "#E8F1EA", ink: "#4A7264", accent: "#5E8F7D", paper: "#F8FAF6" },
+  sage: { wash: "#E8F1EA", ink: "#4A7264", accent: "#5E8F7D", paper: "#F8FAF6" },
+  lavender: { wash: "#D5E7DF", ink: "#4A7264", accent: "#D5E7DF", paper: "#F8FAF6" },
+  sunset: { wash: "#E8F1EA", ink: "#4A7264", accent: "#D5E7DF", paper: "#F8FAF6" },
 }
 
 const tones = studyTones
@@ -178,9 +178,9 @@ function BoardShowcase({ color }: { color: ArtColor }) {
 
 export function NoteThumb({ index }: { index: number }) {
   const palettes = [
-    ["#F6DDD2", "#F07868", "#C8D8C1"],
-    ["#E6DFEC", "#EFB9B0", "#F6DDD2"],
-    ["#E4EFE0", "#F07868", "#EFB9B0"],
+    ["#E8F1EA", "#5E8F7D", "#D5E7DF"],
+    ["#D5E7DF", "#D5E7DF", "#E8F1EA"],
+    ["#E8F1EA", "#5E8F7D", "#D5E7DF"],
   ]
   const [wash, a, b] = palettes[index % palettes.length]
   return (
@@ -188,9 +188,9 @@ export function NoteThumb({ index }: { index: number }) {
       <rect width="640" height="360" fill={wash} />
       <circle cx="470" cy="150" r="78" fill={a} opacity="0.85" />
       <circle cx="180" cy="230" r="54" fill={b} />
-      <rect x="72" y="78" width="180" height="12" rx="6" fill="#25231F" opacity="0.2" />
-      <rect x="72" y="104" width="120" height="8" rx="4" fill="#25231F" opacity="0.12" />
-      <path d="M80 250c40-40 80-20 120-50" fill="none" stroke="#25231F" strokeWidth="2" opacity="0.25" />
+      <rect x="72" y="78" width="180" height="12" rx="6" fill="#1F2D2B" opacity="0.2" />
+      <rect x="72" y="104" width="120" height="8" rx="4" fill="#1F2D2B" opacity="0.12" />
+      <path d="M80 250c40-40 80-20 120-50" fill="none" stroke="#1F2D2B" strokeWidth="2" opacity="0.25" />
     </svg>
   )
 }

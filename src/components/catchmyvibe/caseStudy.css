@@ -1,12 +1,12 @@
 .cmv-study {
-  --cmv: #e98c76;
-  --cmv-deep: #29232b;
-  --cmv-soft: #fff9f5;
-  --cmv-ink: #29232b;
+  --cmv: #5E8F7D;
+  --cmv-deep: #1F2D2B;
+  --cmv-soft: #F8FAF6;
+  --cmv-ink: #1F2D2B;
   position: relative;
   z-index: 0;
   color: var(--cmv-ink);
-  background: #fff9f5;
+  background: #F8FAF6;
 }
 
 .cmv-study-bar {
@@ -19,7 +19,7 @@
 }
 
 .cmv-study-bar a {
-  color: #716b65;
+  color: #5A6A66;
   font-size: 0.92rem;
   font-weight: 600;
   text-decoration: none;
@@ -38,10 +38,10 @@
   margin: 1rem auto 0;
   padding: 1.6rem 1.2rem 1.3rem;
   overflow: hidden;
-  border: 1px solid #f0e4dc;
+  border: 1px solid #D5E7DF;
   border-radius: 1.25rem;
   background: #ffffff;
-  box-shadow: 0 10px 28px rgba(41, 35, 43, 0.05);
+  box-shadow: 0 10px 28px rgba(31, 45, 43, 0.05);
 }
 
 .cmv-hero img {
@@ -83,7 +83,7 @@
   margin: 0.9rem 0 0;
   padding: 0.35rem 0.8rem;
   border-radius: 999px;
-  background: #e6dfec;
+  background: #D5E7DF;
   color: var(--cmv-deep);
   font-family: var(--font-serif);
   font-size: 1.2rem;
@@ -92,7 +92,7 @@
 .cmv-lead {
   max-width: 36rem;
   margin: 0.85rem 0 0;
-  color: #3f342f;
+  color: #1F2D2B;
   font-size: 1.05rem;
   line-height: 1.5;
 }
@@ -108,11 +108,11 @@
   padding: 0.75rem 0.85rem;
   border-radius: 1rem;
   background: rgba(255, 255, 255, 0.82);
-  box-shadow: inset 0 0 0 1px #f6ddd2;
+  box-shadow: inset 0 0 0 1px #E8F1EA;
 }
 
 .cmv-facts dt {
-  color: #716b65;
+  color: #5A6A66;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -128,7 +128,7 @@
 .cmv-note {
   max-width: 40rem;
   margin: 0.9rem 0 0;
-  color: #5c564f;
+  color: #5A6A66;
   font-size: 0.92rem;
   line-height: 1.45;
 }
@@ -144,12 +144,12 @@
   padding: 0.85rem;
   border-radius: 1.2rem;
   background: #fff;
-  box-shadow: 0 10px 30px rgba(70, 48, 96, 0.05);
+  box-shadow: 0 10px 30px rgba(31, 45, 43, 0.05);
 }
 
 .cmv-toc p {
   margin: 0 0.4rem;
-  color: #716b65;
+  color: #5A6A66;
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -168,13 +168,13 @@
   gap: 0.3rem;
   padding: 0.32rem 0.4rem;
   border-radius: 0.7rem;
-  color: #716b65;
+  color: #5A6A66;
   font-size: 0.84rem;
   text-decoration: none;
 }
 
 .cmv-toc a[aria-current="true"] {
-  background: #fff9f5;
+  background: #F8FAF6;
   color: var(--cmv-deep);
   font-weight: 650;
 }
@@ -194,7 +194,7 @@
   padding: 1.25rem 1.05rem 1.2rem;
   border-radius: 28px;
   background: #fff;
-  box-shadow: 0 14px 36px rgba(70, 48, 96, 0.05);
+  box-shadow: 0 14px 36px rgba(31, 45, 43, 0.05);
 }
 
 .cmv-body section:nth-child(even) {
@@ -203,7 +203,7 @@
 
 .cmv-num {
   margin: 0;
-  color: #e98c76;
+  color: #4A7264;
   font-family: var(--font-serif);
   font-size: 2.4rem;
   line-height: 0.8;
@@ -238,7 +238,7 @@
 .cmv-body p {
   max-width: 46rem;
   margin: 0.7rem 0 0;
-  color: #3f342f;
+  color: #1F2D2B;
   line-height: 1.5;
 }
 
@@ -249,7 +249,7 @@
   margin: 1rem 0 0;
   padding: 1.15rem 1.2rem;
   border-radius: 1.3rem;
-  background: #e98c76;
+  background: #4A7264;
   color: #fff;
   font-family: var(--font-serif);
   font-size: clamp(1.25rem, 2.2vw, 1.7rem);
@@ -282,8 +282,8 @@
 .cmv-arch > div,
 .cmv-arch-io {
   border-radius: 1.15rem;
-  background: #fff9f5;
-  box-shadow: inset 0 0 0 1px #f6ddd2;
+  background: #F8FAF6;
+  box-shadow: inset 0 0 0 1px #E8F1EA;
 }
 
 .cmv-body article,
@@ -315,7 +315,7 @@
   padding: 0.55rem 0.8rem;
   border-radius: 999px;
   background: #fff;
-  box-shadow: inset 0 0 0 1px #e6dfec;
+  box-shadow: inset 0 0 0 1px #D5E7DF;
   font-size: 0.9rem;
 }
 
@@ -328,8 +328,8 @@
   padding: 0.9rem 0.85rem 0.8rem;
   border-radius: 1.15rem;
   background: #ffffff;
-  color: #29232b;
-  border: 1px solid #f6ddd2;
+  color: #1F2D2B;
+  border: 1px solid #E8F1EA;
 }
 
 .cmv-metrics span,
@@ -343,7 +343,7 @@
 }
 
 .cmv-metrics span {
-  color: #e98c76;
+  color: #4A7264;
 }
 
 .cmv-metrics strong {
@@ -357,7 +357,7 @@
 
 .cmv-metrics p {
   margin: 0.25rem 0 0;
-  color: #4a433e;
+  color: #3E524C;
   font-size: 0.86rem;
 }
 
@@ -367,7 +367,7 @@
 }
 
 .cmv-limit {
-  background: #fff6ee;
+  background: #E8F1EA;
 }
 
 .cmv-research article {
@@ -381,14 +381,14 @@
   height: 2.6rem;
   place-items: center;
   border-radius: 999px;
-  background: #e98c76;
+  background: #4A7264;
   color: #fff;
   font-family: var(--font-serif);
   font-size: 1.25rem;
 }
 
 .cmv-research h3 span {
-  color: #716b65;
+  color: #5A6A66;
   font-family: var(--font-sans);
   font-size: 0.85rem;
   font-weight: 600;
@@ -419,7 +419,7 @@
 }
 
 .cmv-trace p:last-child {
-  background: #e6dfec;
+  background: #D5E7DF;
 }
 
 .cmv-trace span {
@@ -431,7 +431,7 @@
 
 .cmv-promise {
   background: #fff;
-  box-shadow: inset 0 0 0 1.5px #e6dfec;
+  box-shadow: inset 0 0 0 1.5px #D5E7DF;
 }
 
 .cmv-prompt {
@@ -485,13 +485,13 @@
 }
 
 .cmv-arch-legend .is-agent {
-  background: #e6dfec;
+  background: #D5E7DF;
   color: var(--cmv-deep);
 }
 
 .cmv-arch-legend .is-rule {
-  background: #ffe8d8;
-  color: #29232b;
+  background: #E8F1EA;
+  color: #1F2D2B;
 }
 
 .cmv-arch {
@@ -509,7 +509,7 @@
   margin: 0;
   padding: 0.2rem 0.55rem;
   border-radius: 999px;
-  background: #e6dfec;
+  background: #D5E7DF;
   color: var(--cmv-deep);
   font-size: 0.78rem;
   letter-spacing: 0.04em;
@@ -517,12 +517,12 @@
 }
 
 .cmv-arch .is-rule {
-  background: #fff6ee;
+  background: #E8F1EA;
 }
 
 .cmv-arch .is-rule h3 {
-  background: #ffe8d8;
-  color: #29232b;
+  background: #E8F1EA;
+  color: #1F2D2B;
 }
 
 .cmv-arch ul,
@@ -545,7 +545,7 @@
 .cmv-epics li p {
   display: block;
   margin-top: 0.15rem;
-  color: #3f342f;
+  color: #1F2D2B;
   font-size: 0.9rem;
   font-weight: 400;
 }
@@ -559,15 +559,15 @@
   text-align: center;
 }
 
-.cmv-moscow article.is-must { background: #fff9f5; }
-.cmv-moscow article.is-should { background: #f6ddd2; }
-.cmv-moscow article.is-could { background: #fff; box-shadow: inset 0 0 0 1px #e6dfec; }
-.cmv-moscow article.is-wont { background: #f6f1ea; }
+.cmv-moscow article.is-must { background: #F8FAF6; }
+.cmv-moscow article.is-should { background: #E8F1EA; }
+.cmv-moscow article.is-could { background: #fff; box-shadow: inset 0 0 0 1px #D5E7DF; }
+.cmv-moscow article.is-wont { background: #E8F1EA; }
 
 .cmv-moscow li,
 .cmv-split li {
   margin-top: 0.4rem;
-  color: #3f342f;
+  color: #1F2D2B;
   font-size: 0.92rem;
 }
 
@@ -592,7 +592,7 @@
 .cmv-epics li {
   margin-top: 0.7rem;
   padding-top: 0.7rem;
-  border-top: 1px solid #e6dfec;
+  border-top: 1px solid #D5E7DF;
 }
 
 .cmv-epics li span {

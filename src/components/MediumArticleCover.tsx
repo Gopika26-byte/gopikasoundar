@@ -4,10 +4,10 @@ import mediumLogo from "../assets/medium-logo.png"
 import type { Tone } from "../data/site"
 
 const washes: Record<Tone, string> = {
-  peach: "#f6ddd2",
-  sage: "#c8d8c1",
-  lavender: "#e6dfec",
-  sunset: "#efb9b0",
+  peach: "#E8F1EA",
+  sage: "#D5E7DF",
+  lavender: "#D5E7DF",
+  sunset: "#D5E7DF",
 }
 
 type MediumArticleCoverProps = {
