@@ -24,7 +24,7 @@ export function MyntraLoopCard() {
         </div>
         <div className="myntra-card-actions">
           <Link className="myntra-btn myntra-btn--fill" to="/work/myntra-loop">
-            View Overview
+            View Case Study
             <ArrowRight size={16} aria-hidden="true" />
           </Link>
           <a className="myntra-btn myntra-btn--line" href={CASE_STUDY_NOTION} target="_blank" rel="noopener noreferrer">

@@ -1834,72 +1834,83 @@ dialog.teardown-lightbox::backdrop {
 
 .myntra-card {
   display: grid;
-  gap: 1.5rem;
-  padding: 1.5rem 1.25rem 1.35rem;
+  gap: 1.25rem;
+  padding: 1.25rem;
   overflow: hidden;
-  color: #241c19;
-  background: #fff9f4;
-  border: 1px solid #ebddd3;
-  border-radius: 28px;
-  box-shadow: 0 12px 32px rgba(70, 48, 30, 0.05);
+  color: #29232b;
+  background: #fff9f5;
+  border: 1px solid #f0e4dc;
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 28px rgba(41, 35, 43, 0.05);
+  transition: box-shadow 180ms ease;
+}
+
+.myntra-card:hover {
+  box-shadow: 0 16px 36px rgba(41, 35, 43, 0.08);
 }
 
 .myntra-card-kicker {
   margin: 0;
+  color: #e98c76;
   font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  line-height: 1.4;
-}
-
-.myntra-card-status {
-  margin: 0.55rem 0 0;
-  color: #d45345;
-  font-size: 0.95rem;
-  font-weight: 600;
-  line-height: 1.35;
-}
-
-.myntra-card-title {
-  max-width: 8.8em;
-  margin: 0.7rem 0 0;
-  font-family: var(--font-serif);
-  font-size: clamp(2.15rem, 4.6vw, 3.15rem);
-  font-weight: 400;
-  line-height: 0.98;
-  letter-spacing: -0.03em;
-}
-
-.myntra-card-summary {
-  max-width: 34rem;
-  margin: 0.85rem 0 0;
-  color: #3f342f;
-  font-size: 1.02rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
   line-height: 1.45;
 }
 
+.myntra-card-status {
+  margin: 0.65rem 0 0;
+  color: #716b65;
+  font-size: 0.92rem;
+  font-weight: 550;
+  line-height: 1.4;
+}
+
+.myntra-card-title {
+  max-width: 16em;
+  margin: 0.55rem 0 0;
+  color: #29232b;
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 2.4vw, 2.45rem);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.myntra-card-summary {
+  max-width: 36rem;
+  margin: 0.75rem 0 0;
+  color: #29232b;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
 .myntra-card-panel {
-  max-width: 34rem;
-  margin-top: 1.35rem;
-  padding: 1.25rem 1.35rem 1.3rem;
-  color: #fff;
-  background: linear-gradient(180deg, #e88876 0%, #d96f5b 100%);
-  border-radius: 1.35rem;
+  max-width: 36rem;
+  margin-top: 1.15rem;
+  padding: 1rem 1.1rem;
+  color: #29232b;
+  background: #ffffff;
+  border: 1px solid #f6ddd2;
+  border-radius: 0.9rem;
 }
 
 .myntra-card-panel h4 {
   margin: 0;
-  font-size: 1.35rem;
-  font-weight: 650;
-  letter-spacing: -0.02em;
-  line-height: 1.2;
+  color: #29232b;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.25;
 }
 
 .myntra-card-panel p {
-  margin: 0.45rem 0 0;
-  font-size: 0.98rem;
+  margin: 0.4rem 0 0;
+  color: #4a433e;
+  font-size: 0.95rem;
   font-weight: 450;
-  line-height: 1.45;
+  line-height: 1.55;
 }
 
 .myntra-card-actions {
@@ -1914,51 +1925,57 @@ dialog.teardown-lightbox::backdrop {
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  min-height: 2.7rem;
-  padding: 0.55rem 1.15rem;
-  color: #241c19;
-  font-size: 0.95rem;
+  min-height: 2.65rem;
+  padding: 0.55rem 1.05rem;
+  color: #29232b;
+  font-size: 0.92rem;
   font-weight: 600;
-  line-height: 1;
+  line-height: 1.2;
   text-decoration: none;
   border-radius: 999px;
-  transition: background-color 160ms ease, outline-color 160ms ease;
+  transition: background-color 160ms ease, border-color 160ms ease;
 }
 
 .myntra-btn:focus-visible {
-  outline: 2px solid #241c19;
+  outline: 2px solid #29232b;
   outline-offset: 3px;
 }
 
 .myntra-btn--fill {
-  background: #f6cfc2;
+  background: #e98c76;
+  color: #fff;
 }
 
 .myntra-btn--fill:hover,
 .myntra-btn--fill:focus-visible {
-  background: #f3c2b2;
+  background: #d97862;
 }
 
 .myntra-btn--line {
-  background: #fff9f4;
-  border: 1.5px solid #e07a68;
+  background: #fff;
+  border: 1px solid #e98c76;
 }
 
 .myntra-btn--line:hover,
 .myntra-btn--line:focus-visible {
-  background: #fff;
+  background: #fff9f5;
 }
 
 .myntra-card-stage {
   display: flex;
   align-items: center;
   justify-content: center;
+  min-height: 16rem;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: #f6ddd2;
 }
 
 .myntra-card-phone {
   display: block;
-  width: min(100%, 22rem);
+  width: min(100%, 16.5rem);
   height: auto;
+  object-fit: contain;
 }
 
 @media (max-width: 519px) {
@@ -1977,101 +1994,45 @@ dialog.teardown-lightbox::backdrop {
   }
 
   .myntra-card-copy {
-    padding: 2.15rem 1.25rem 1.9rem 2.5rem;
+    padding: 1.75rem 1.35rem 1.6rem 1.85rem;
   }
 
   .myntra-card-title {
-    font-size: clamp(2.55rem, 2.85vw, 3.25rem);
+    font-size: clamp(2rem, 2.3vw, 2.45rem);
   }
 
   .myntra-card-stage {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
+    min-height: 100%;
+    margin: 0.85rem 0.85rem 0.85rem 0;
+    border-radius: 1rem;
   }
 
   .myntra-card-phone {
-    width: 100%;
+    width: min(100%, 17.5rem);
     height: auto;
   }
 }
 
-.cmv-card {
-  transition: transform 180ms ease, box-shadow 180ms ease;
-}
-
-.cmv-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 18px 40px rgba(72, 48, 96, 0.1);
-}
-
-.cmv-card .myntra-card-status {
-  color: #6d5194;
+.cmv-card .myntra-card-stage {
+  background: #efe8f2;
 }
 
 .cmv-card .myntra-card-title {
-  max-width: 11.5em;
-}
-
-.cmv-card .myntra-card-panel {
-  background: linear-gradient(180deg, #8660ab 0%, #74529f 100%);
-}
-
-.cmv-card .myntra-btn {
-  cursor: pointer;
-  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
-}
-
-.cmv-card .myntra-btn--fill {
-  background: #e6cef2;
-}
-
-.cmv-card .myntra-btn--fill:hover,
-.cmv-card .myntra-btn--fill:focus-visible {
-  background: #dcc0ee;
-}
-
-.cmv-card .myntra-btn--line {
-  border-color: #7d5ea3;
-}
-
-.cmv-card .myntra-btn--line:hover,
-.cmv-card .myntra-btn--line:focus-visible {
-  background: #f7f1fb;
-}
-
-.cmv-card .myntra-card-phone {
-  transition: transform 180ms ease;
-}
-
-.cmv-card:hover .myntra-card-phone {
-  transform: translateY(-6px);
+  max-width: 14em;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cmv-card,
-  .cmv-card .myntra-btn,
-  .cmv-card .myntra-card-phone {
+  .myntra-card {
     transition: none;
   }
-
-  .cmv-card:hover,
-  .cmv-card:hover .myntra-card-phone {
-    transform: none;
-  }
-}
-
-.tc-card .myntra-card-status {
-  color: #c45373;
 }
 
 .tc-card .myntra-card-title {
-  max-width: 12.5em;
-  font-size: clamp(2rem, 2.45vw, 2.75rem);
+  max-width: 16em;
 }
 
-.tc-card .myntra-card-panel {
-  background: linear-gradient(180deg, #f3a3bb 0%, #e07b98 100%);
+.tc-card .myntra-card-stage {
+  background: #fff3ee;
 }
 
 .tc-tags {
@@ -2085,24 +2046,25 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .tc-tags li {
-  padding: 0.35rem 0.7rem;
+  padding: 0.32rem 0.65rem;
   border-radius: 999px;
   background: #fff;
-  box-shadow: inset 0 0 0 1px #f0d5df;
-  color: #6d4452;
-  font-size: 0.82rem;
-  font-weight: 650;
+  box-shadow: inset 0 0 0 1px #f6ddd2;
+  color: #29232b;
+  font-size: 0.8rem;
+  font-weight: 600;
 }
 
 .tc-decision {
-  max-width: 34rem;
+  max-width: 36rem;
   margin: 0.9rem 0 0;
-  padding: 0.7rem 0.9rem;
-  border-radius: 1rem;
-  background: #f4e8f8;
-  color: #5d3a72;
+  padding: 0.7rem 0.85rem;
+  border-left: 2px solid #e6dfec;
+  border-radius: 0;
+  background: #fff;
+  color: #29232b;
   font-size: 0.95rem;
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
 .tc-decision strong {
@@ -2110,21 +2072,21 @@ dialog.teardown-lightbox::backdrop {
 }
 
 .tc-card .myntra-btn--fill {
-  background: #f8d5e0;
+  background: #e98c76;
 }
 
 .tc-card .myntra-btn--fill:hover,
 .tc-card .myntra-btn--fill:focus-visible {
-  background: #f3c4d3;
+  background: #d97862;
 }
 
 .tc-card .myntra-btn--line {
-  border-color: #e07b98;
+  border-color: #e98c76;
 }
 
 .tc-card .myntra-btn--line:hover,
 .tc-card .myntra-btn--line:focus-visible {
-  background: #fff5f7;
+  background: #fff9f5;
 }
 
 .prd-doc {
