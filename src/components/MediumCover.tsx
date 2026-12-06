@@ -1,10 +1,10 @@
 import type { Tone } from "../data/site"
 
 const tones: Record<Tone, { wash: string; ink: string; accent: string; paper: string }> = {
-  peach: { wash: "#E8F1EA", ink: "#4A7264", accent: "#5E8F7D", paper: "#F8FAF6" },
-  sage: { wash: "#E8F1EA", ink: "#4A7264", accent: "#5E8F7D", paper: "#F8FAF6" },
-  lavender: { wash: "#D5E7DF", ink: "#4A7264", accent: "#D5E7DF", paper: "#F8FAF6" },
-  sunset: { wash: "#E8F1EA", ink: "#4A7264", accent: "#D5E7DF", paper: "#F8FAF6" },
+  peach: { wash: "#F6DDD2", ink: "#8C4A3A", accent: "#F07868", paper: "#FFF9F5" },
+  sage: { wash: "#E4EFE0", ink: "#3D5A46", accent: "#8AA884", paper: "#F7FBF6" },
+  lavender: { wash: "#E6DFEC", ink: "#5C4E68", accent: "#C4B3D4", paper: "#FBF8FD" },
+  sunset: { wash: "#F8E3DC", ink: "#8C4A3A", accent: "#EFB9B0", paper: "#FFF8F5" },
 }
 
 export function MediumCover({ id, tone, coverSrc }: { id: string; tone: Tone; coverSrc: string }) {

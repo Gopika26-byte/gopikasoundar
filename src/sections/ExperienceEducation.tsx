@@ -40,9 +40,9 @@ const skills = [
 function Sparkles() {
   return (
     <svg className="foundation-spark" viewBox="0 0 72 48" aria-hidden="true">
-      <path d="M58 6l1.4 4.2L64 12l-4.6 1.6L58 18l-1.4-4.4L52 12l4.6-1.8z" fill="#5E8F7D" />
-      <path d="M46 16l.8 2.4 2.4.8-2.4.8L46 22.4l-.8-2.4-2.4-.8 2.4-.8z" fill="#8FB5A4" />
-      <path d="M66 24l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#E8F1EA" />
+      <path d="M58 6l1.4 4.2L64 12l-4.6 1.6L58 18l-1.4-4.4L52 12l4.6-1.8z" fill="#EFC56D" />
+      <path d="M46 16l.8 2.4 2.4.8-2.4.8L46 22.4l-.8-2.4-2.4-.8 2.4-.8z" fill="#B995CE" />
+      <path d="M66 24l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#E8B4C8" />
     </svg>
   )
 }
@@ -50,19 +50,19 @@ function Sparkles() {
 function DeskScene() {
   return (
     <svg viewBox="0 0 240 148" role="img" aria-label="Laptop, notebook, plant and coffee">
-      <rect x="18" y="78" width="46" height="36" rx="4" fill="#E8F1EA" />
-      <path d="M26 88h30M26 96h22M26 104h26" stroke="#5E8F7D" strokeWidth="1.7" strokeLinecap="round" />
-      <path d="M148 86c8-18 22-18 22-2 0 10-8 14-11 22h-8c2-8-8-12-3-20z" fill="#D5E7DF" />
-      <rect x="154" y="108" width="16" height="12" rx="2" fill="#D5E7DF" />
-      <rect x="62" y="36" width="92" height="62" rx="6" fill="#D5E7DF" />
-      <rect x="70" y="44" width="76" height="46" rx="3" fill="#F8FAF6" />
-      <path d="M92 60l-8 8 8 8" fill="none" stroke="#5E8F7D" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M124 60l8 8-8 8" fill="none" stroke="#5E8F7D" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M114 56l-7 20" fill="none" stroke="#5E8F7D" strokeWidth="2.2" strokeLinecap="round" />
-      <path d="M48 100h124l-10 16H58z" fill="#5E8F7D" />
-      <rect x="186" y="72" width="28" height="22" rx="4" fill="#D5E7DF" />
-      <path d="M214 78h6a8 8 0 0 1 0 12h-6" fill="none" stroke="#5E8F7D" strokeWidth="1.8" />
-      <path d="M194 66c2-6 6-6 4 0M204 64c2-7 6-6 4 1" fill="none" stroke="#D5E7DF" strokeWidth="1.6" strokeLinecap="round" />
+      <rect x="18" y="78" width="46" height="36" rx="4" fill="#F6D7C8" />
+      <path d="M26 88h30M26 96h22M26 104h26" stroke="#E98C76" strokeWidth="1.7" strokeLinecap="round" />
+      <path d="M148 86c8-18 22-18 22-2 0 10-8 14-11 22h-8c2-8-8-12-3-20z" fill="#C9D7B8" />
+      <rect x="154" y="108" width="16" height="12" rx="2" fill="#E7C4A8" />
+      <rect x="62" y="36" width="92" height="62" rx="6" fill="#F6C7B6" />
+      <rect x="70" y="44" width="76" height="46" rx="3" fill="#FFF9F6" />
+      <path d="M92 60l-8 8 8 8" fill="none" stroke="#E98C76" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M124 60l8 8-8 8" fill="none" stroke="#E98C76" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M114 56l-7 20" fill="none" stroke="#E98C76" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M48 100h124l-10 16H58z" fill="#E98C76" />
+      <rect x="186" y="72" width="28" height="22" rx="4" fill="#E7B7C4" />
+      <path d="M214 78h6a8 8 0 0 1 0 12h-6" fill="none" stroke="#E98C76" strokeWidth="1.8" />
+      <path d="M194 66c2-6 6-6 4 0M204 64c2-7 6-6 4 1" fill="none" stroke="#E8C4A4" strokeWidth="1.6" strokeLinecap="round" />
     </svg>
   )
 }

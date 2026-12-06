@@ -5,13 +5,13 @@ import bitsomLogo from "../assets/bitsom-lockup.png"
 function LaptopMark() {
   return (
     <svg viewBox="0 0 112 86" role="img" aria-label="Laptop showing code">
-      <rect x="22" y="6" width="68" height="48" rx="6" fill="#D5E7DF" />
-      <rect x="28" y="12" width="56" height="36" rx="3" fill="#F8FAF6" />
-      <path d="M44 24l-7 7 7 7" fill="none" stroke="#5E8F7D" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M68 24l7 7-7 7" fill="none" stroke="#5E8F7D" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M60 22l-6 18" fill="none" stroke="#5E8F7D" strokeWidth="2.2" strokeLinecap="round" />
-      <path d="M8 58h96l-8 14H16z" fill="#5E8F7D" />
-      <path d="M46 62h20" stroke="#F8FAF6" strokeWidth="2.2" strokeLinecap="round" opacity="0.75" />
+      <rect x="22" y="6" width="68" height="48" rx="6" fill="#F6C7B6" />
+      <rect x="28" y="12" width="56" height="36" rx="3" fill="#FFF9F6" />
+      <path d="M44 24l-7 7 7 7" fill="none" stroke="#E98C76" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M68 24l7 7-7 7" fill="none" stroke="#E98C76" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M60 22l-6 18" fill="none" stroke="#E98C76" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M8 58h96l-8 14H16z" fill="#E98C76" />
+      <path d="M46 62h20" stroke="#FFF6F2" strokeWidth="2.2" strokeLinecap="round" opacity="0.75" />
     </svg>
   )
 }
@@ -19,9 +19,9 @@ function LaptopMark() {
 function BulbMark() {
   return (
     <svg viewBox="0 0 88 96" role="img" aria-label="Lightbulb">
-      <path d="M44 6v8M16 26l6 5M72 26l-6 5M10 48h8M70 48h8" stroke="#5E8F7D" strokeWidth="2.2" strokeLinecap="round" />
-      <path d="M44 16a22 22 0 0 1 12 40.2V64H32v-7.8A22 22 0 0 1 44 16z" fill="#E8F1EA" stroke="#4A7264" strokeWidth="1.6" />
-      <path d="M36 68h16M38 73h12M40 78h8" stroke="#4A7264" strokeWidth="2.1" strokeLinecap="round" />
+      <path d="M44 6v8M16 26l6 5M72 26l-6 5M10 48h8M70 48h8" stroke="#E7C56A" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M44 16a22 22 0 0 1 12 40.2V64H32v-7.8A22 22 0 0 1 44 16z" fill="#F8E3A4" stroke="#E2B85A" strokeWidth="1.6" />
+      <path d="M36 68h16M38 73h12M40 78h8" stroke="#E2B85A" strokeWidth="2.1" strokeLinecap="round" />
     </svg>
   )
 }
@@ -29,10 +29,10 @@ function BulbMark() {
 function BooksMark() {
   return (
     <svg viewBox="0 0 96 80" role="img" aria-label="Stack of books">
-      <rect x="12" y="52" width="72" height="16" rx="3.5" fill="#D5E7DF" />
-      <rect x="16" y="34" width="66" height="16" rx="3.5" fill="#8FB5A4" />
-      <rect x="14" y="16" width="68" height="16" rx="3.5" fill="#E8F1EA" />
-      <path d="M22 21h30M22 25h18" stroke="#F8FAF6" strokeWidth="1.7" strokeLinecap="round" />
+      <rect x="12" y="52" width="72" height="16" rx="3.5" fill="#CDB6E4" />
+      <rect x="16" y="34" width="66" height="16" rx="3.5" fill="#B995CE" />
+      <rect x="14" y="16" width="68" height="16" rx="3.5" fill="#E4D4F2" />
+      <path d="M22 21h30M22 25h18" stroke="#FFF9F6" strokeWidth="1.7" strokeLinecap="round" />
     </svg>
   )
 }
@@ -40,18 +40,18 @@ function BooksMark() {
 function TargetBriefcase() {
   return (
     <svg viewBox="0 0 220 168" role="img" aria-label="Target with an arrow in the centre and a briefcase">
-      <circle cx="86" cy="78" r="58" fill="#E8F1EA" />
-      <circle cx="86" cy="78" r="43" fill="#F8FAF6" />
-      <circle cx="86" cy="78" r="28" fill="#8FB5A4" />
-      <circle cx="86" cy="78" r="15" fill="#F8FAF6" />
-      <circle cx="86" cy="78" r="6" fill="#5E8F7D" />
-      <path d="M158 24 96 72" stroke="#4A7264" strokeWidth="3.2" strokeLinecap="round" />
-      <path d="M92 66l18 2-8 14z" fill="#4A7264" />
-      <path d="M158 24l-8 16 18 1z" fill="#5E8F7D" />
-      <path d="M146 14l8 7M164 12l3 9" stroke="#5E8F7D" strokeWidth="2.2" strokeLinecap="round" />
-      <rect x="112" y="102" width="76" height="46" rx="8" fill="#D5E7DF" />
-      <path d="M136 102v-8a14 11 0 0 1 28 0v8" fill="none" stroke="#8FB5A4" strokeWidth="3.2" />
-      <rect x="144" y="118" width="12" height="8" rx="2" fill="#F8FAF6" />
+      <circle cx="86" cy="78" r="58" fill="#F8D5C8" />
+      <circle cx="86" cy="78" r="43" fill="#FFF8F5" />
+      <circle cx="86" cy="78" r="28" fill="#F0A894" />
+      <circle cx="86" cy="78" r="15" fill="#FFF8F5" />
+      <circle cx="86" cy="78" r="6" fill="#E98C76" />
+      <path d="M158 24 96 72" stroke="#C9846C" strokeWidth="3.2" strokeLinecap="round" />
+      <path d="M92 66l18 2-8 14z" fill="#C9846C" />
+      <path d="M158 24l-8 16 18 1z" fill="#EFC56D" />
+      <path d="M146 14l8 7M164 12l3 9" stroke="#E7C56A" strokeWidth="2.2" strokeLinecap="round" />
+      <rect x="112" y="102" width="76" height="46" rx="8" fill="#CDB6E4" />
+      <path d="M136 102v-8a14 11 0 0 1 28 0v8" fill="none" stroke="#B995CE" strokeWidth="3.2" />
+      <rect x="144" y="118" width="12" height="8" rx="2" fill="#FFF8F5" />
     </svg>
   )
 }
@@ -67,9 +67,9 @@ function JourneyPath() {
     <svg className="journey-path" viewBox="0 0 1100 72" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
       <defs>
         <linearGradient id="journey-stroke" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stopColor="#5E8F7D" />
-          <stop offset="48%" stopColor="#5E8F7D" />
-          <stop offset="100%" stopColor="#8FB5A4" />
+          <stop offset="0%" stopColor="#E98C76" />
+          <stop offset="48%" stopColor="#EFC56D" />
+          <stop offset="100%" stopColor="#B995CE" />
         </linearGradient>
       </defs>
       <path
@@ -81,9 +81,9 @@ function JourneyPath() {
         strokeLinecap="round"
         strokeDasharray="2 10"
       />
-      <circle cx="184" cy="40" r="8" fill="#FFFFFF" stroke="#5E8F7D" strokeWidth="2.6" />
-      <circle cx="550" cy="38" r="8" fill="#FFFFFF" stroke="#5E8F7D" strokeWidth="2.6" />
-      <circle cx="916" cy="36" r="8" fill="#FFFFFF" stroke="#8FB5A4" strokeWidth="2.6" />
+      <circle cx="184" cy="40" r="8" fill="#fffaf7" stroke="#E98C76" strokeWidth="2.6" />
+      <circle cx="550" cy="38" r="8" fill="#fffaf7" stroke="#EFC56D" strokeWidth="2.6" />
+      <circle cx="916" cy="36" r="8" fill="#fffaf7" stroke="#B995CE" strokeWidth="2.6" />
     </svg>
   )
 }
