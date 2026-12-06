@@ -1,6 +1,7 @@
 import type { LucideIcon } from "lucide-react"
 import { ArrowRight, Award, ExternalLink, Flag, Lightbulb, ListChecks, MessageSquare, Route, Search } from "lucide-react"
-import { useNavigate, type MouseEvent, type ReactNode } from "react-router-dom"
+import type { MouseEvent, ReactNode } from "react"
+import { useNavigate } from "react-router-dom"
 import swiggyVisual from "../assets/swiggy-bag-editorial.jpg"
 import zeptoVisual from "../assets/zepto-basket-editorial.jpg"
 import { Reveal } from "../components/Reveal"
