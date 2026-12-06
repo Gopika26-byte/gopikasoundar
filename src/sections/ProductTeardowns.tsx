@@ -28,7 +28,7 @@ export function ProductTeardowns() {
   const [preview, setPreview] = useState<Preview | null>(null)
 
   return (
-    <section id="teardowns" className="bg-white/40" aria-labelledby="teardowns-heading">
+    <section id="teardowns" aria-labelledby="teardowns-heading">
       <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 md:py-28">
         <Reveal id="teardowns-start">
           <div className="teardown-kicker">

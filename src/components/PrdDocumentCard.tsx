@@ -6,10 +6,10 @@ import { publicPath } from "../lib/publicPath"
 type PrdDocument = (typeof prdDocuments)[number]
 
 const accents: Record<Tone, { bar: string; ink: string }> = {
-  peach: { bar: "#f07868", ink: "#b84538" },
-  lavender: { bar: "#b39bc4", ink: "#5c4e68" },
-  sage: { bar: "#7d9a76", ink: "#3d5a46" },
-  sunset: { bar: "#efb9b0", ink: "#b84538" },
+  peach: { bar: "#7A5CF5", ink: "#2A1E3D" },
+  lavender: { bar: "#7A5CF5", ink: "#2A1E3D" },
+  sage: { bar: "#D8D0E5", ink: "#2A1E3D" },
+  sunset: { bar: "#E6E1FB", ink: "#2A1E3D" },
 }
 
 function canTrackPointer() {

@@ -4,7 +4,7 @@ import { prdDocuments } from "../data/site"
 
 export function PrdShowcase() {
   return (
-    <section id="documentation" className="bg-white/40" aria-labelledby="documentation-heading">
+    <section id="documentation" aria-labelledby="documentation-heading">
       <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 md:py-28">
         <Reveal id="documentation-start">
           <p className="eyebrow">Product documentation (PRDs)</p>
