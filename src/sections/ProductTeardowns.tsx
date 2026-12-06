@@ -1,8 +1,8 @@
-import { ArrowUpRight, Award, X } from "lucide-react"
-import { useEffect, useRef, useState, type MouseEvent, type ReactNode } from "react"
-import { useNavigate } from "react-router-dom"
-import swiggyVisual from "../assets/swiggy-teardown.jpg"
-import zeptoVisual from "../assets/zepto-teardown.jpg"
+import type { LucideIcon } from "lucide-react"
+import { ArrowRight, Award, ExternalLink, Flag, Lightbulb, ListChecks, MessageSquare, Route, Search } from "lucide-react"
+import { useNavigate, type MouseEvent, type ReactNode } from "react-router-dom"
+import swiggyVisual from "../assets/swiggy-bag-editorial.jpg"
+import zeptoVisual from "../assets/zepto-basket-editorial.jpg"
 import { Reveal } from "../components/Reveal"
 import { PORTFOLIO_SCROLL_KEY, teardownPath, teardowns, type PortfolioNavState, type Teardown } from "../data/teardowns"
 import { publicPath } from "../lib/publicPath"
@@ -10,137 +10,119 @@ import { publicPath } from "../lib/publicPath"
 const teardownVisuals: Record<string, { src: string; alt: string }> = {
   "swiggy-instamart": {
     src: swiggyVisual,
-    alt: "Swiggy logo beside a delivery bag and a phone showing an arrival in 10 minutes.",
+    alt: "An orange insulated food-delivery bag on a wooden table.",
   },
   "zepto-support": {
     src: zeptoVisual,
-    alt: "Zepto logo beside a grocery bag and a phone listing missing item, wrong item, and quality issue.",
+    alt: "A purple grocery basket holding lettuce, tomatoes, a lemon and a bottle of milk.",
   },
 }
 
-type Preview = {
-  slug: string
-  src: string
-  alt: string
+const teardownTitles: Record<string, string> = {
+  "swiggy-instamart": "Swiggy – Product Teardown",
+  "zepto-support": "Zepto – Product Teardown",
+}
+
+const teardownHighlights: Record<string, { icon: LucideIcon; value: string; label: string }[]> = {
+  "swiggy-instamart": [
+    { icon: Lightbulb, value: "3", label: "hypotheses" },
+    { icon: Route, value: "3", label: "directions" },
+    { icon: Flag, value: "ETA-first", label: "recommended" },
+  ],
+  "zepto-support": [
+    { icon: MessageSquare, value: "40", label: "customer reviews" },
+    { icon: Search, value: "3", label: "findings" },
+    { icon: ListChecks, value: "3", label: "recommendations" },
+  ],
 }
 
 export function ProductTeardowns() {
-  const [preview, setPreview] = useState<Preview | null>(null)
-
   return (
     <section id="teardowns" className="bg-white/40" aria-labelledby="teardowns-heading">
-      <div className="mx-auto max-w-[1120px] px-5 py-20 sm:px-8 md:py-28">
+      <div className="mx-auto max-w-[1180px] px-5 py-20 sm:px-8 md:py-28">
         <Reveal id="teardowns-start">
-          <div className="teardown-kicker">
-            <p>Product teardowns</p>
-            <span aria-hidden="true" />
+          <div className="study-intro">
+            <p className="study-intro-kicker">Product teardowns</p>
+            <h2 id="teardowns-heading" className="study-intro-title display">
+              Product Teardowns
+            </h2>
+            <p className="study-intro-lead">
+              Analysing real products to uncover opportunities and product thinking.
+            </p>
           </div>
-          <h2 id="teardowns-heading" className="display mt-3 text-[clamp(2.4rem,4vw,3.5rem)] text-ink">
-            Looking closer. <em>Thinking deeper.</em>
-          </h2>
-          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted sm:text-base">
-            Every product has a story behind its decisions. I enjoy exploring those decisions,
-            uncovering moments of friction, and thinking about how everyday experiences could work a
-            little better.
-          </p>
         </Reveal>
 
-        <div className="doc-grid">
+        <div className="teardown-showcases">
           {teardowns.map((item, index) => (
-            <Reveal key={item.slug} delay={index * 80} className="h-full">
-              <TeardownCard item={item} onPreview={setPreview} />
+            <Reveal key={item.slug} delay={index * 90} className="h-full">
+              <TeardownCard item={item} />
             </Reveal>
           ))}
         </div>
       </div>
-      <TeardownLightbox preview={preview} onClose={() => setPreview(null)} />
     </section>
   )
 }
 
-function TeardownScene({ src, alt }: { src: string; alt: string }) {
-  return (
-    <span className="teardown-scene">
-      <img className="teardown-photo" src={src} alt={alt} width={894} height={458} />
-    </span>
-  )
-}
-
-function TeardownCard({ item, onPreview }: { item: Teardown; onPreview: (preview: Preview) => void }) {
+function TeardownCard({ item }: { item: Teardown }) {
   const visual = teardownVisuals[item.slug]
-  const destination = item.href ?? teardownPath(item.slug)
+  const highlights = teardownHighlights[item.slug] ?? []
+  const tone = item.tone === "lavender" ? "lavender" : "peach"
 
   return (
-    <article className={`teardown-card teardown-card--${item.tone} surface flex h-full flex-col overflow-hidden`}>
-      {visual ? (
-        <button
-          type="button"
-          className="teardown-visual"
-          aria-label={`View larger image: ${visual.alt}`}
-          onClick={() => onPreview({ slug: item.slug, src: visual.src, alt: visual.alt })}
-        >
-          <TeardownScene src={visual.src} alt="" />
-        </button>
-      ) : null}
-      <div className="teardown-body">
-        <p className="teardown-category">{item.category}</p>
-        <h3>{item.title}</h3>
-        <p className="teardown-summary">{item.summary}</p>
-        {item.recognition ? (
-          <p className="teardown-banner">
-            <Award size={16} strokeWidth={1.75} aria-hidden="true" />
-            {item.recognition.label}
+    <article className="study-card">
+      <div className="teardown-photo-wrap">
+        {visual ? (
+          <img
+            className="study-card-photo"
+            src={visual.src}
+            alt={visual.alt}
+            width={1280}
+            height={720}
+            style={{ objectPosition: item.slug === "swiggy-instamart" ? "center 92%" : "center 62%" }}
+          />
+        ) : null}
+        {item.slug === "swiggy-instamart" ? (
+          <p className="teardown-approval">
+            <Award size={18} strokeWidth={1.75} aria-hidden="true" />
+            <span>
+              <strong>Approved by</strong>
+              Director &amp; Head of Product at Swiggy
+            </span>
           </p>
         ) : null}
-        <ul className="teardown-tags">
-          {item.tags.map((tag) => (
-            <li key={tag}>{tag}</li>
-          ))}
+      </div>
+      <div className="study-card-body">
+        <p className={`study-card-category study-card-category--${tone}`}>Product Teardown</p>
+        <h3 className="study-card-title">{teardownTitles[item.slug] ?? item.title}</h3>
+        <p className="study-card-desc">{item.summary}</p>
+        <ul className="study-card-highlights">
+          {highlights.map((highlight) => {
+            const Icon = highlight.icon
+            return (
+              <li key={highlight.label}>
+                <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
+                <strong>{highlight.value}</strong>
+                <span>{highlight.label}</span>
+              </li>
+            )
+          })}
         </ul>
-        <TeardownLink to={destination} external={Boolean(item.href)} className="teardown-explore">
-          {item.cta}
-          {item.href ? <span className="sr-only">, opens in a new tab</span> : null}
-          <span className="teardown-explore-arrow">
-            <ArrowUpRight size={16} aria-hidden="true" />
-          </span>
-        </TeardownLink>
+        <div className="study-card-actions">
+          <TeardownLink to={teardownPath(item.slug)} className="study-card-cta">
+            View Teardown
+            <ArrowRight size={16} aria-hidden="true" />
+          </TeardownLink>
+          {item.href ? (
+            <TeardownLink to={item.href} external className="study-card-notion">
+              Read detailed teardown
+              <ExternalLink size={13} aria-hidden="true" />
+              <span className="sr-only"> (opens in a new tab)</span>
+            </TeardownLink>
+          ) : null}
+        </div>
       </div>
     </article>
-  )
-}
-
-function TeardownLightbox({ preview, onClose }: { preview: Preview | null; onClose: () => void }) {
-  const dialogRef = useRef<HTMLDialogElement>(null)
-  const closeRef = useRef<HTMLButtonElement>(null)
-
-  useEffect(() => {
-    const dialog = dialogRef.current
-    if (!dialog) return
-    if (preview && !dialog.open) dialog.showModal()
-    if (!preview && dialog.open) dialog.close()
-    if (preview) closeRef.current?.focus()
-  }, [preview])
-
-  return (
-    <dialog
-      ref={dialogRef}
-      className="teardown-lightbox"
-      aria-label={preview ? `Enlarged image: ${preview.alt}` : "Image preview"}
-      onClose={onClose}
-      onClick={(event) => {
-        if (event.target === event.currentTarget) onClose()
-      }}
-    >
-      {preview ? (
-        <div className="teardown-lightbox-frame">
-          <TeardownScene src={preview.src} alt={preview.alt} />
-          <button ref={closeRef} type="button" className="teardown-lightbox-close" onClick={onClose}>
-            <span className="sr-only">Close image preview</span>
-            <X size={18} aria-hidden="true" />
-          </button>
-        </div>
-      ) : null}
-    </dialog>
   )
 }
 
@@ -169,7 +151,7 @@ function TeardownLink({
 
   if (external) {
     return (
-      <a href={to} className={className} target="_blank" rel="noopener noreferrer" onClick={onClick}>
+      <a href={to} className={className} target="_blank" rel="noopener noreferrer">
         {children}
       </a>
     )
