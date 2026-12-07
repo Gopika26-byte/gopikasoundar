@@ -49,8 +49,6 @@ export const hero = {
   intro:
     "I'm Gopika. I have a habit of questioning confusing buttons, investigating frustrating user journeys, and wondering, 'Could we make this better?' I turn those little curiosities into meaningful product ideas using research, data, and a whole lot of problem-solving.",
   capabilities: [
-    { title: "Product Strategy & Execution.", icon: "compass" as const },
-    { title: "User-Centric Problem Solving.", icon: "heart" as const },
     { title: "Graduated from BITS Pilani, November 2026.", icon: "cap" as const },
   ],
 }
