@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, Compass, Heart, Target } from "lucide-react"
+import { ArrowRight, ArrowUpRight, Compass, GraduationCap, Heart } from "lucide-react"
 import { useCallback } from "react"
 import heroImage from "../assets/hero-sunset.jpg"
 import { useContactMenu } from "../components/contact/ContactMenuProvider"
@@ -10,7 +10,7 @@ import { hero } from "../data/site"
 const icons = {
   compass: Compass,
   heart: Heart,
-  target: Target,
+  cap: GraduationCap,
 }
 
 const washes = ["bg-peach", "bg-sage", "bg-lavender"]

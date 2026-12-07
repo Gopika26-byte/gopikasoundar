@@ -51,7 +51,7 @@ export const hero = {
   capabilities: [
     { title: "Product Strategy & Execution.", icon: "compass" as const },
     { title: "User-Centric Problem Solving.", icon: "heart" as const },
-    { title: "Impact-Driven Thinking.", icon: "target" as const },
+    { title: "BITS Pilani Graduate.", icon: "cap" as const },
   ],
 }
 
