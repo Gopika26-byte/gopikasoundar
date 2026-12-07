@@ -3,7 +3,6 @@ import { Reveal } from "../components/Reveal"
 import annaLogo from "../assets/anna-university.png"
 import bitsomLogo from "../assets/bitsom.jpg"
 import cognizantOffice from "../assets/cognizant-office.jpg"
-import masaiLogo from "../assets/masai.png"
 import srmLogo from "../assets/srm-ramapuram.png"
 
 const academicCards = [
@@ -48,10 +47,8 @@ function AcademicCards() {
               </span>
             ) : null}
             {card.id === "bitsom" ? (
-              <span className="edu-logo edu-logo--pair">
+              <span className="edu-logo edu-logo--bitsom">
                 <img src={bitsomLogo} alt="BITSOM, BITS School of Management" />
-                <span className="edu-logo-rule" aria-hidden="true" />
-                <img src={masaiLogo} alt="MASAI School" />
               </span>
             ) : null}
           </div>

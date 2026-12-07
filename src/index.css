@@ -4646,6 +4646,10 @@ a.contact-row:focus-visible .contact-row-action svg {
   object-fit: contain;
 }
 
+.edu-logo--bitsom img {
+  max-height: 9rem;
+}
+
 .edu-logo--srm {
   position: relative;
   width: min(13.5rem, 88%);
@@ -4662,28 +4666,6 @@ a.contact-row:focus-visible .contact-row-action svg {
   max-width: none;
   max-height: none;
   height: auto;
-}
-
-.edu-logo--pair {
-  gap: 0.85rem;
-}
-
-.edu-logo--pair img:first-child {
-  max-height: 6.1rem;
-}
-
-.edu-logo--pair img:last-child {
-  width: 6.4rem;
-  max-width: 6.4rem;
-  max-height: 3.7rem;
-  border-radius: 0.35rem;
-}
-
-.edu-logo-rule {
-  width: 1px;
-  height: 4.4rem;
-  background: #e9e1d8;
-  flex: none;
 }
 
 .edu-foot {
