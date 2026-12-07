@@ -4621,7 +4621,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 11.25rem;
+  height: 8rem;
   background: #faf7f2;
 }
 
@@ -4642,17 +4642,17 @@ a.contact-row:focus-visible .contact-row-action svg {
   width: auto;
   max-width: 100%;
   height: auto;
-  max-height: 6.75rem;
+  max-height: 6.25rem;
   object-fit: contain;
 }
 
 .edu-logo--bitsom img {
-  max-height: 9rem;
+  max-height: 6.85rem;
 }
 
 .edu-logo--srm {
   position: relative;
-  width: min(13.5rem, 88%);
+  width: min(15rem, 92%);
   height: auto;
   aspect-ratio: 288 / 116;
   overflow: hidden;
