@@ -1,7 +1,7 @@
 import { ChevronDown, File, FileText, Layers, Menu, X } from "lucide-react"
 import { useEffect, useId, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react"
 import { useLocation } from "react-router-dom"
-import { navItems, navSpy, profile, workNavItems } from "../data/site"
+import { navItems, navSpy, workNavItems } from "../data/site"
 import { ContactMenu } from "./contact/ContactMenu"
 import { useContactMenu } from "./contact/ContactMenuProvider"
 import { Mark } from "./Mark"
@@ -87,7 +87,7 @@ export function Nav() {
             className="flex items-center gap-2 rounded-lg py-1 pr-2 font-serif text-xl tracking-tight text-ink"
           >
             <Mark />
-            {profile.name}
+            Gopika Soundar
           </SectionLink>
 
           <div className="hidden items-center gap-0.5 lg:flex">

@@ -720,9 +720,13 @@ h2[id] {
   }
 
   .hero-highlights {
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     gap: 1.35rem;
     max-width: 36rem;
+  }
+
+  .hero-highlights li {
+    flex: 0 0 auto;
   }
 }
 

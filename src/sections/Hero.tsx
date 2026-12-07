@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, Compass, Heart, Target } from "lucide-react"
+import { ArrowRight, ArrowUpRight, Compass, GraduationCap, Heart } from "lucide-react"
 import { useCallback } from "react"
 import heroImage from "../assets/hero-sunset.jpg"
 import { useContactMenu } from "../components/contact/ContactMenuProvider"
@@ -10,7 +10,7 @@ import { hero } from "../data/site"
 const icons = {
   compass: Compass,
   heart: Heart,
-  target: Target,
+  cap: GraduationCap,
 }
 
 const washes = ["bg-peach", "bg-sage", "bg-lavender"]
@@ -77,7 +77,14 @@ export function Hero() {
                 >
                   <Icon size={16} aria-hidden="true" />
                 </span>
-                <span className="max-w-[10.5rem] leading-snug">{item.title}</span>
+                {item.icon === "cap" ? (
+                  <span className="leading-snug">
+                    <span className="block whitespace-nowrap">Graduated from BITS Pilani</span>
+                    <span className="block whitespace-nowrap">November 2026.</span>
+                  </span>
+                ) : (
+                  <span className="max-w-[10.5rem] leading-snug">{item.title}</span>
+                )}
               </li>
             )
           })}
