@@ -36,36 +36,41 @@ function AcademicCards() {
     <div className="edu-grid">
       {academicCards.map((card) => (
         <article key={card.id} className="edu-card">
-          {card.id === "srm" ? (
-            <span className="edu-logo edu-logo--srm">
-              <img src={srmLogo} alt="SRM Institute of Science and Technology" />
-            </span>
-          ) : null}
-          {card.id === "anna" ? (
-            <span className="edu-logo">
-              <img src={annaLogo} alt="Anna University" />
-            </span>
-          ) : null}
-          {card.id === "bitsom" ? (
-            <span className="edu-logo edu-logo--pair">
-              <img src={bitsomLogo} alt="BITSOM, BITS School of Management" />
-              <span className="edu-logo-rule" aria-hidden="true" />
-              <img src={masaiLogo} alt="MASAI School" />
-            </span>
-          ) : null}
-          <h3 className="display edu-title">{card.title}</h3>
-          <p className="edu-copy">{card.copy}</p>
-          <div className="edu-foot">
-            <span className="edu-date">
-              <CalendarIcon />
-              {card.dates}
-            </span>
-            {"status" in card ? (
-              <span className="edu-done">
-                <span aria-hidden="true">✓</span>
-                {card.status}
+          <div className="edu-banner">
+            {card.id === "srm" ? (
+              <span className="edu-logo edu-logo--srm">
+                <img src={srmLogo} alt="SRM Institute of Science and Technology" />
               </span>
             ) : null}
+            {card.id === "anna" ? (
+              <span className="edu-logo">
+                <img src={annaLogo} alt="Anna University" />
+              </span>
+            ) : null}
+            {card.id === "bitsom" ? (
+              <span className="edu-logo edu-logo--pair">
+                <img src={bitsomLogo} alt="BITSOM, BITS School of Management" />
+                <span className="edu-logo-rule" aria-hidden="true" />
+                <img src={masaiLogo} alt="MASAI School" />
+              </span>
+            ) : null}
+          </div>
+          <div className="edu-card-body">
+            <p className={`study-card-category study-card-category--${card.tone}`}>Education</p>
+            <h3 className="study-card-title">{card.title}</h3>
+            <p className="study-card-desc">{card.copy}</p>
+            <div className="edu-foot">
+              <span className="edu-date">
+                <CalendarIcon />
+                {card.dates}
+              </span>
+              {"status" in card ? (
+                <span className="edu-done">
+                  <span aria-hidden="true">✓</span>
+                  {card.status}
+                </span>
+              ) : null}
+            </div>
           </div>
         </article>
       ))}
