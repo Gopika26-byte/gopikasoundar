@@ -77,15 +77,13 @@ export function Hero() {
                 >
                   <Icon size={16} aria-hidden="true" />
                 </span>
-                <span className="max-w-[10.5rem] leading-snug">
-                  {item.icon === "cap" ? (
-                    <span className="text-coral-deep">
-                      <span className="font-medium">BITS Pilani</span> Graduate.
-                    </span>
-                  ) : (
-                    item.title
-                  )}
-                </span>
+                {item.icon === "cap" ? (
+                  <span className="max-w-[10.5rem] font-normal font-serif text-sm leading-snug text-ink">
+                    BITS Pilani Graduate.
+                  </span>
+                ) : (
+                  <span className="max-w-[10.5rem] leading-snug">{item.title}</span>
+                )}
               </li>
             )
           })}
