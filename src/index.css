@@ -2407,7 +2407,7 @@ h2[id] {
     width: 100%;
     height: 100%;
     aspect-ratio: auto;
-    object-position: 74% 100%;
+    object-position: 74% 72%;
   }
 
   .farewell-copy {
@@ -2457,7 +2457,7 @@ h2[id] {
   }
 
   .farewell-art img {
-    object-position: 70% 100%;
+    object-position: 70% 68%;
   }
 
   .farewell-copy {
