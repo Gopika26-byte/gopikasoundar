@@ -192,25 +192,6 @@ export function ExperienceEducationSection() {
                 </ul>
               </div>
             </div>
-            <hr className="experience-rule" />
-            <dl className="experience-metrics">
-              <div>
-                <dt className="display">100+</dt>
-                <dd>Applications supported</dd>
-              </div>
-              <div>
-                <dt className="display">40%</dt>
-                <dd>Fewer repeat incidents</dd>
-              </div>
-              <div>
-                <dt className="display">30%</dt>
-                <dd>Increase in L2 resolutions YoY</dd>
-              </div>
-              <div>
-                <dt className="display">100%</dt>
-                <dd>Team SLA compliance (3 consecutive years)</dd>
-              </div>
-            </dl>
           </div>
         </Reveal>
 
