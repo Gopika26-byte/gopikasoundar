@@ -79,9 +79,9 @@ export function Hero() {
                 </span>
                 <span className="max-w-[10.5rem] leading-snug">
                   {item.icon === "cap" ? (
-                    <>
-                      <span className="font-medium text-coral-deep">BITS Pilani</span> Graduate.
-                    </>
+                    <span className="text-coral-deep">
+                      <span className="font-medium">BITS Pilani</span> Graduate.
+                    </span>
                   ) : (
                     item.title
                   )}
