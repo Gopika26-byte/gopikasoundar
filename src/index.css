@@ -4005,6 +4005,225 @@ a.contact-row:focus-visible .contact-row-action svg {
   line-height: 1.08;
 }
 
+.experience-feature .study-intro-lead {
+  max-width: 42rem;
+}
+
+.experience-cover {
+  margin: 1.4rem 0 0;
+}
+
+.experience-cover img {
+  display: block;
+  width: 100%;
+  height: clamp(11.5rem, 28vw, 18.25rem);
+  object-fit: cover;
+  object-position: center 42%;
+  border-radius: 0.9rem;
+}
+
+.experience-cover figcaption {
+  margin: 0.45rem 0 0;
+  color: #8a7c76;
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+.experience-cover figcaption a {
+  color: inherit;
+}
+
+.experience-role {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.7rem;
+  margin-top: 1.15rem;
+}
+
+.experience-company {
+  margin: 0;
+  color: #29232b;
+  font-size: clamp(1.75rem, 2.5vw, 2.05rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.experience-role-title,
+.experience-role-designation,
+.experience-role-area,
+.experience-role-project,
+.experience-role-dates {
+  margin: 0;
+}
+
+.experience-role-title {
+  color: #29232b;
+  font-size: 1.02rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.experience-role-designation,
+.experience-role-area {
+  margin-top: 0.16rem;
+  color: #716b65;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.experience-role-project {
+  margin-top: 0.38rem;
+  color: #e98c76;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.experience-role-context {
+  font-weight: 500;
+}
+
+.experience-role-dates {
+  color: #4a433e;
+  font-size: 0.95rem;
+}
+
+.experience-rule {
+  height: 0;
+  margin: 1.15rem 0;
+  border: 0;
+  border-top: 1px solid #e9e1d8;
+}
+
+.experience-contributions-heading {
+  margin: 0;
+  color: #29232b;
+  font-size: clamp(1.45rem, 2vw, 1.7rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.experience-contributions {
+  margin: 0.85rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-contributions li {
+  position: relative;
+  margin: 0 0 0.85rem;
+  padding-left: 0.95rem;
+  color: #29232b;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.experience-contributions li:last-child {
+  margin-bottom: 0;
+}
+
+.experience-contributions li::before {
+  content: "";
+  position: absolute;
+  top: 0.62rem;
+  left: 0;
+  width: 0.3rem;
+  height: 0.3rem;
+  border-radius: 999px;
+  background: #cfc4bc;
+}
+
+.experience-contributions strong {
+  font-weight: 680;
+}
+
+.experience-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0.1rem 0 0;
+}
+
+.experience-metrics div {
+  min-width: 0;
+  padding: 0 0.9rem 0.15rem 0;
+}
+
+.experience-metrics div:nth-child(even) {
+  padding-right: 0;
+  padding-left: 0.9rem;
+  border-left: 1px solid #e9e1d8;
+}
+
+.experience-metrics div:nth-child(n + 3) {
+  margin-top: 0.95rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid #e9e1d8;
+}
+
+.experience-metrics dt {
+  margin: 0;
+  color: #e98c76;
+  font-size: clamp(2.05rem, 4vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.experience-metrics dd {
+  margin: 0.38rem 0 0;
+  max-width: 12rem;
+  color: #4a433e;
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+@media (min-width: 860px) {
+  .experience-role {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 1.65rem;
+  }
+
+  .experience-company {
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    padding-right: 1.65rem;
+    border-right: 1px solid #e9e1d8;
+  }
+
+  .experience-role-dates {
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    padding-left: 1.65rem;
+    border-left: 1px solid #e9e1d8;
+    white-space: nowrap;
+  }
+
+  .experience-metrics {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .experience-metrics div,
+  .experience-metrics div:nth-child(even),
+  .experience-metrics div:nth-child(n + 3) {
+    margin-top: 0;
+    padding: 0 1.2rem;
+    border-top: 0;
+    border-left: 1px solid #e9e1d8;
+  }
+
+  .experience-metrics div:first-child {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .experience-metrics div:last-child {
+    padding-right: 0;
+  }
+}
+
 .foundation-panel {
   position: relative;
   display: grid;
