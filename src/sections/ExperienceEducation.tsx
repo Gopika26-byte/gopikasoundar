@@ -145,7 +145,6 @@ export function ExperienceEducationSection() {
               <p className="experience-role-dates">2021 – Present</p>
             </div>
             <hr className="experience-rule" />
-            <h3 className="display experience-contributions-heading">Key Contributions</h3>
             <ul className="experience-contributions">
               <li className="experience-contribution-card">
                 <h4 className="display experience-contribution-title">Fewer repeat incidents</h4>
