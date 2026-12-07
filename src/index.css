@@ -4009,8 +4009,20 @@ a.contact-row:focus-visible .contact-row-action svg {
   max-width: 42rem;
 }
 
-.experience-cover {
+.experience-profile {
+  display: flex;
+  flex-direction: column;
   margin: 1.4rem 0 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #f0e4dc;
+  border-radius: 1rem;
+  box-shadow: 0 8px 22px rgba(41, 35, 43, 0.05);
+}
+
+.experience-cover {
+  display: contents;
+  margin: 0;
 }
 
 .experience-cover img {
@@ -4019,11 +4031,12 @@ a.contact-row:focus-visible .contact-row-action svg {
   height: clamp(6.4rem, 15.5vw, 10rem);
   object-fit: cover;
   object-position: center 36%;
-  border-radius: 0.9rem;
 }
 
 .experience-cover figcaption {
-  margin: 0.45rem 0 0;
+  order: 2;
+  margin: 0;
+  padding: 0 1.15rem 1rem;
   color: #8a7c76;
   font-size: 0.72rem;
   line-height: 1.4;
@@ -4037,7 +4050,8 @@ a.contact-row:focus-visible .contact-row-action svg {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 0.7rem;
-  margin-top: 1.15rem;
+  margin: 0;
+  padding: 1.05rem 1.15rem 0.75rem;
 }
 
 .experience-company {
