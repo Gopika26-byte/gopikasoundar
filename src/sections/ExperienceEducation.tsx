@@ -105,6 +105,8 @@ function CalendarIcon() {
 }
 
 export function ExperienceEducationSection() {
+  const [contributionsOpen, setContributionsOpen] = useState(false)
+
   return (
     <section id="experience" className="foundation" aria-labelledby="experience-heading">
       <div className="foundation-inner mx-auto max-w-[1120px] px-5 sm:px-8">
@@ -146,7 +148,23 @@ export function ExperienceEducationSection() {
             </div>
             <hr className="experience-rule" />
             <h3 className="display experience-contributions-heading">Key Contributions</h3>
-            <ul className="experience-contributions">
+            <button
+              type="button"
+              className="experience-contributions-toggle"
+              aria-expanded={contributionsOpen}
+              aria-controls="experience-contributions"
+              onClick={() => setContributionsOpen((open) => !open)}
+            >
+              {contributionsOpen ? "Hide Key Contributions" : "View Key Contributions"}
+              <ChevronDown size={16} strokeWidth={1.75} aria-hidden="true" />
+            </button>
+            <div
+              id="experience-contributions"
+              className={`experience-contributions-panel${contributionsOpen ? " is-open" : ""}`}
+              aria-hidden={!contributionsOpen}
+            >
+              <div className="experience-contributions-panel-inner">
+                <ul className="experience-contributions">
               <li>
                 Analysed recurring incidents across <strong>100+ Crop Science applications</strong> to identify
                 root causes and user pain points; collaborated with Product Specialists and development teams to
@@ -171,7 +189,9 @@ export function ExperienceEducationSection() {
                 Specialist team. Secured stakeholder approval and collaborated with the development team to
                 implement the enhancement, improving in-app guidance and user experience.
               </li>
-            </ul>
+                </ul>
+              </div>
+            </div>
             <hr className="experience-rule" />
             <dl className="experience-metrics">
               <div>
