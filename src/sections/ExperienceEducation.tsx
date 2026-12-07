@@ -1,10 +1,8 @@
-import { BadgeCheck, ChevronDown, LayoutGrid, MousePointerClick, TrendingDown, TrendingUp, Users } from "lucide-react"
-import { useState } from "react"
+import { BadgeCheck, LayoutGrid, MousePointerClick, TrendingDown, TrendingUp, Users } from "lucide-react"
 import { Reveal } from "../components/Reveal"
 import annaLogo from "../assets/anna-university.png"
 import bitsomLogo from "../assets/bitsom.jpg"
 import cognizantOffice from "../assets/cognizant-office.jpg"
-import masaiLogo from "../assets/masai.png"
 import srmLogo from "../assets/srm-ramapuram.png"
 
 const academicCards = [
@@ -33,64 +31,46 @@ const academicCards = [
 ] as const
 
 function AcademicCards() {
-  const [openId, setOpenId] = useState<string | null>(null)
-
   return (
     <div className="edu-grid">
-      {academicCards.map((card) => {
-        const open = openId === card.id
-        const panelId = `education-${card.id}`
-        return (
-          <article key={card.id} className={`edu-card edu-card--${card.tone}${open ? " is-open" : ""}`}>
-            <h3 className="edu-card-heading">
-              <button
-                type="button"
-                className="edu-card-toggle"
-                aria-expanded={open}
-                aria-controls={panelId}
-                onClick={() => setOpenId((current) => (current === card.id ? null : card.id))}
-              >
-                {card.id === "srm" ? (
-                  <span className="edu-logo edu-logo--srm">
-                    <img src={srmLogo} alt="SRM Institute of Science and Technology" />
-                  </span>
-                ) : null}
-                {card.id === "anna" ? (
-                  <span className="edu-logo">
-                    <img src={annaLogo} alt="Anna University" />
-                  </span>
-                ) : null}
-                {card.id === "bitsom" ? (
-                  <span className="edu-logo edu-logo--pair">
-                    <img src={bitsomLogo} alt="BITSOM, BITS School of Management" />
-                    <span className="edu-logo-rule" aria-hidden="true" />
-                    <img src={masaiLogo} alt="MASAI School" />
-                  </span>
-                ) : null}
-                <span className="edu-title">{card.title}</span>
-                <span className="edu-foot">
-                  <span className="edu-date">
-                    <CalendarIcon />
-                    {card.dates}
-                  </span>
-                  {"status" in card ? (
-                    <span className="edu-done">
-                      <span aria-hidden="true">✓</span>
-                      {card.status}
-                    </span>
-                  ) : null}
+      {academicCards.map((card) => (
+        <article key={card.id} className="edu-card">
+          <div className="edu-banner">
+            {card.id === "srm" ? (
+              <span className="edu-logo edu-logo--srm">
+                <img src={srmLogo} alt="SRM Institute of Science and Technology" />
+              </span>
+            ) : null}
+            {card.id === "anna" ? (
+              <span className="edu-logo">
+                <img src={annaLogo} alt="Anna University" />
+              </span>
+            ) : null}
+            {card.id === "bitsom" ? (
+              <span className="edu-logo edu-logo--bitsom">
+                <img src={bitsomLogo} alt="BITSOM, BITS School of Management" />
+              </span>
+            ) : null}
+          </div>
+          <div className="edu-card-body">
+            <p className={`study-card-category study-card-category--${card.tone}`}>Education</p>
+            <h3 className="study-card-title">{card.title}</h3>
+            <p className="study-card-desc">{card.copy}</p>
+            <div className="edu-foot">
+              <span className="edu-date">
+                <CalendarIcon />
+                {card.dates}
+              </span>
+              {"status" in card ? (
+                <span className="edu-done">
+                  <span aria-hidden="true">✓</span>
+                  {card.status}
                 </span>
-                <span className="edu-arrow" aria-hidden="true">
-                  <ChevronDown size={15} strokeWidth={1.75} />
-                </span>
-                <span id={panelId} className="edu-detail" role="region" aria-hidden={!open}>
-                  <span className="edu-detail-inner">{card.copy}</span>
-                </span>
-              </button>
-            </h3>
-          </article>
-        )
-      })}
+              ) : null}
+            </div>
+          </div>
+        </article>
+      ))}
     </div>
   )
 }
