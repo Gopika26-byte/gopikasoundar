@@ -101,21 +101,13 @@ export function ExperienceEducationSection() {
               <figure className="experience-cover">
                 <img
                   src={cognizantOffice}
-                  alt="Cognizant delivery centre in Chennai"
+                  alt="Cognizant office with the company name on the glass facade"
                 />
-                <figcaption>
-                  Photograph by Cognizant,{" "}
-                  <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license">
-                    CC BY-SA 2.0
-                  </a>
-                </figcaption>
               </figure>
               <div className="experience-role">
-                <h3 className="display experience-company">Cognizant</h3>
                 <div className="experience-role-copy">
                   <p className="experience-role-title">App Ops Engineer – SEG</p>
                   <p className="experience-role-designation">Senior Systems Engineer | Track Lead</p>
-                  <p className="experience-role-area">Enterprise Applications</p>
                   <p className="experience-role-project">
                     <span>Project:</span> Bayer Crop Science{" "}
                     <span className="experience-role-context">

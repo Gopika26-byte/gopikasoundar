@@ -4034,20 +4034,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   width: 100%;
   height: clamp(6.4rem, 15.5vw, 10rem);
   object-fit: cover;
-  object-position: center 36%;
-}
-
-.experience-cover figcaption {
-  order: 2;
-  margin: 0;
-  padding: 0 1.15rem 1rem;
-  color: #8a7c76;
-  font-size: 0.72rem;
-  line-height: 1.4;
-}
-
-.experience-cover figcaption a {
-  color: inherit;
+  object-position: 18% 22%;
 }
 
 .experience-role {
@@ -4058,17 +4045,8 @@ a.contact-row:focus-visible .contact-row-action svg {
   padding: 1.05rem 1.15rem 0.75rem;
 }
 
-.experience-company {
-  margin: 0;
-  color: #29232b;
-  font-size: clamp(1.75rem, 2.5vw, 2.05rem);
-  font-weight: 400;
-  line-height: 1.1;
-}
-
 .experience-role-title,
 .experience-role-designation,
-.experience-role-area,
 .experience-role-project,
 .experience-role-dates {
   margin: 0;
@@ -4081,8 +4059,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   line-height: 1.35;
 }
 
-.experience-role-designation,
-.experience-role-area {
+.experience-role-designation {
   margin-top: 0.16rem;
   color: #716b65;
   font-size: 0.95rem;
@@ -4196,17 +4173,9 @@ a.contact-row:focus-visible .contact-row-action svg {
 
 @media (min-width: 860px) {
   .experience-role {
-    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
     column-gap: 1.65rem;
-  }
-
-  .experience-company {
-    align-self: stretch;
-    display: flex;
-    align-items: center;
-    padding-right: 1.65rem;
-    border-right: 1px solid #e9e1d8;
   }
 
   .experience-role-dates {
