@@ -105,8 +105,6 @@ function CalendarIcon() {
 }
 
 export function ExperienceEducationSection() {
-  const [contributionsOpen, setContributionsOpen] = useState(false)
-
   return (
     <section id="experience" className="foundation" aria-labelledby="experience-heading">
       <div className="foundation-inner mx-auto max-w-[1120px] px-5 sm:px-8">
@@ -148,50 +146,44 @@ export function ExperienceEducationSection() {
             </div>
             <hr className="experience-rule" />
             <h3 className="display experience-contributions-heading">Key Contributions</h3>
-            <button
-              type="button"
-              className="experience-contributions-toggle"
-              aria-expanded={contributionsOpen}
-              aria-controls="experience-contributions"
-              onClick={() => setContributionsOpen((open) => !open)}
-            >
-              {contributionsOpen ? "Hide Key Contributions" : "View Key Contributions"}
-              <ChevronDown size={16} strokeWidth={1.75} aria-hidden="true" />
-            </button>
-            <div
-              id="experience-contributions"
-              className={`experience-contributions-panel${contributionsOpen ? " is-open" : ""}`}
-              aria-hidden={!contributionsOpen}
-            >
-              <div className="experience-contributions-panel-inner">
-                <ul className="experience-contributions">
-              <li>
-                Analysed recurring incidents across <strong>100+ Crop Science applications</strong> to identify
-                root causes and user pain points; collaborated with Product Specialists and development teams to
-                implement automated prompts, notifications and guided instructions,{" "}
-                <strong>reducing repeat incidents by 40%</strong>.
+            <ul className="experience-contributions">
+              <li className="experience-contribution-card">
+                <h4 className="display experience-contribution-title">Fewer repeat incidents</h4>
+                <p>
+                  Analysed recurring incidents across <strong>100+ Crop Science applications</strong> to identify
+                  root causes and user pain points; collaborated with Product Specialists and development teams to
+                  implement automated prompts, notifications and guided instructions,{" "}
+                  <strong>reducing repeat incidents by 40%</strong>.
+                </p>
               </li>
-              <li>
-                Led a <strong>12-member team</strong> in managing and prioritising business-critical incidents.
-                Contributed to the <strong>Ask Velocity AI initiative</strong> (a digital platform within Bayer Crop
-                Science), helping users retrieve prompt-based answers from regularly maintained SOPs to improve
-                information accessibility and incident resolution.
+              <li className="experience-contribution-card">
+                <h4 className="display experience-contribution-title">Ask Velocity AI</h4>
+                <p>
+                  Led a <strong>12-member team</strong> in managing and prioritising business-critical incidents.
+                  Contributed to the <strong>Ask Velocity AI initiative</strong> (a digital platform within Bayer Crop
+                  Science), helping users retrieve prompt-based answers from regularly maintained SOPs to improve
+                  information accessibility and incident resolution.
+                </p>
               </li>
-              <li>
-                Facilitated monthly deep-dive discussions with Product Specialists and led P1/P2 bridge calls with
-                customers and engineering teams. Drove the Left Shift initiative by reviewing <strong>600+ eligible incidents</strong>,
-                improving SOPs and securing stakeholder approvals,{" "}
-                <strong>increasing L2-resolved incidents by 30% year over year</strong>. Maintained{" "}
-                <strong>100% team SLA compliance for three consecutive years</strong>.
+              <li className="experience-contribution-card">
+                <h4 className="display experience-contribution-title">Left Shift</h4>
+                <p>
+                  Facilitated monthly deep-dive discussions with Product Specialists and led P1/P2 bridge calls with
+                  customers and engineering teams. Drove the Left Shift initiative by reviewing{" "}
+                  <strong>600+ eligible incidents</strong>, improving SOPs and securing stakeholder approvals,{" "}
+                  <strong>increasing L2-resolved incidents by 30% year over year</strong>. Maintained{" "}
+                  <strong>100% team SLA compliance for three consecutive years</strong>.
+                </p>
               </li>
-              <li>
-                Identified UX friction in an application workflow and proposed contextual tooltips to the Product
-                Specialist team. Secured stakeholder approval and collaborated with the development team to
-                implement the enhancement, improving in-app guidance and user experience.
+              <li className="experience-contribution-card">
+                <h4 className="display experience-contribution-title">Contextual tooltips</h4>
+                <p>
+                  Identified UX friction in an application workflow and proposed contextual tooltips to the Product
+                  Specialist team. Secured stakeholder approval and collaborated with the development team to
+                  implement the enhancement, improving in-app guidance and user experience.
+                </p>
               </li>
-                </ul>
-              </div>
-            </div>
+            </ul>
           </div>
         </Reveal>
 
