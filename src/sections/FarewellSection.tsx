@@ -53,7 +53,7 @@ function FarewellContent() {
 
 function FarewellActions() {
   return (
-    <div className="load-in mt-8 flex flex-wrap items-center gap-3 [animation-delay:160ms]">
+    <div className="load-in mt-5 flex flex-wrap items-center gap-3 [animation-delay:160ms]">
       {profile.resumeHref ? (
         <a className="btn btn-secondary" href={profile.resumeHref} download={resumeDownloadName}>
           <Download size={16} aria-hidden="true" />
