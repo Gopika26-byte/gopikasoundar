@@ -8,7 +8,7 @@ export function MediumArticles() {
 
   return (
     <section id="writing" aria-labelledby="writing-heading">
-      <div className="mx-auto max-w-[1180px] px-5 py-14 sm:px-8 md:py-20">
+      <div className="mx-auto max-w-[1180px] px-5 py-12 sm:px-8 md:py-18">
         <Reveal>
           <p className="eyebrow">Thoughts & writing</p>
           <h2 id="writing-heading" className="display mt-3 text-[clamp(2.4rem,4vw,3.5rem)] text-ink">
