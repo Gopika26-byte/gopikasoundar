@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, Compass, GraduationCap, Heart } from "lucide-react"
+import { ArrowRight, ArrowUpRight, GraduationCap } from "lucide-react"
 import { useCallback } from "react"
 import heroImage from "../assets/hero-sunset.jpg"
 import { useContactMenu } from "../components/contact/ContactMenuProvider"
@@ -8,12 +8,10 @@ import { SectionLink } from "../components/SectionLink"
 import { hero } from "../data/site"
 
 const icons = {
-  compass: Compass,
-  heart: Heart,
   cap: GraduationCap,
 }
 
-const washes = ["bg-peach", "bg-sage", "bg-lavender"]
+const washes = ["bg-lavender"]
 
 export function Hero() {
   const { open, anchor, panelId, toggle, setAnchorNode } = useContactMenu()
