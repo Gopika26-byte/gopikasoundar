@@ -4005,6 +4005,202 @@ a.contact-row:focus-visible .contact-row-action svg {
   line-height: 1.08;
 }
 
+.experience-feature .study-intro-lead {
+  max-width: 42rem;
+}
+
+.experience-cover {
+  margin: 1.4rem 0 0;
+}
+
+.experience-cover img {
+  display: block;
+  width: 100%;
+  height: clamp(6.4rem, 15.5vw, 10rem);
+  object-fit: cover;
+  object-position: center 36%;
+  border-radius: 0.9rem;
+}
+
+.experience-cover figcaption {
+  margin: 0.45rem 0 0;
+  color: #8a7c76;
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+.experience-cover figcaption a {
+  color: inherit;
+}
+
+.experience-role {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.7rem;
+  margin-top: 1.15rem;
+}
+
+.experience-company {
+  margin: 0;
+  color: #29232b;
+  font-size: clamp(1.75rem, 2.5vw, 2.05rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.experience-role-title,
+.experience-role-designation,
+.experience-role-area,
+.experience-role-project,
+.experience-role-dates {
+  margin: 0;
+}
+
+.experience-role-title {
+  color: #29232b;
+  font-size: 1.02rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.experience-role-designation,
+.experience-role-area {
+  margin-top: 0.16rem;
+  color: #716b65;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.experience-role-project {
+  margin-top: 0.38rem;
+  color: #e98c76;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.experience-role-context {
+  font-weight: 500;
+}
+
+.experience-role-dates {
+  color: #4a433e;
+  font-size: 0.95rem;
+}
+
+.experience-rule {
+  height: 0;
+  margin: 1.15rem 0;
+  border: 0;
+  border-top: 1px solid #e9e1d8;
+}
+
+.experience-contributions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-contribution-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  padding: 1.15rem 1.15rem 1.25rem;
+  color: #29232b;
+  background: #ffffff;
+  border: 1px solid #f0e4dc;
+  border-radius: 1rem;
+  box-shadow: 0 8px 22px rgba(41, 35, 43, 0.05);
+}
+
+.experience-contribution-title {
+  margin: 0;
+  color: #29232b;
+  font-size: clamp(1.35rem, 2vw, 1.55rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.experience-contribution-card p {
+  margin: 0.55rem 0 0;
+  color: #4a433e;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.experience-contribution-card strong {
+  color: #29232b;
+  font-weight: 680;
+}
+
+.experience-contribution-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(6.4rem, 1fr));
+  gap: 0.55rem 0.75rem;
+  margin: auto 0 0;
+  padding: 0.9rem 0 0;
+  list-style: none;
+}
+
+.experience-contribution-highlights li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.12rem;
+  min-width: 0;
+  color: #e98c76;
+}
+
+.experience-contribution-highlights strong {
+  font-size: 0.95rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.experience-contribution-highlights span {
+  color: #716b65;
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+@media (min-width: 768px) {
+  .experience-contributions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+}
+
+@media (min-width: 860px) {
+  .experience-role {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 1.65rem;
+  }
+
+  .experience-company {
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    padding-right: 1.65rem;
+    border-right: 1px solid #e9e1d8;
+  }
+
+  .experience-role-dates {
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    padding-left: 1.65rem;
+    border-left: 1px solid #e9e1d8;
+    white-space: nowrap;
+  }
+}
+
 .foundation-panel {
   position: relative;
   display: grid;
