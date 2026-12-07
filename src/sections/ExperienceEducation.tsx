@@ -1,4 +1,4 @@
-import { ChevronDown } from "lucide-react"
+import { BadgeCheck, ChevronDown, LayoutGrid, MousePointerClick, TrendingDown, TrendingUp, Users } from "lucide-react"
 import { useState } from "react"
 import { Reveal } from "../components/Reveal"
 import annaLogo from "../assets/anna-university.png"
@@ -155,6 +155,18 @@ export function ExperienceEducationSection() {
                   implement automated prompts, notifications and guided instructions,{" "}
                   <strong>reducing repeat incidents by 40%</strong>.
                 </p>
+                <ul className="experience-contribution-highlights">
+                  <li>
+                    <LayoutGrid size={16} strokeWidth={1.75} aria-hidden="true" />
+                    <strong>100+</strong>
+                    <span>applications</span>
+                  </li>
+                  <li>
+                    <TrendingDown size={16} strokeWidth={1.75} aria-hidden="true" />
+                    <strong>40%</strong>
+                    <span>fewer repeats</span>
+                  </li>
+                </ul>
               </li>
               <li className="experience-contribution-card">
                 <h4 className="display experience-contribution-title">Ask Velocity AI</h4>
@@ -164,6 +176,13 @@ export function ExperienceEducationSection() {
                   Science), helping users retrieve prompt-based answers from regularly maintained SOPs to improve
                   information accessibility and incident resolution.
                 </p>
+                <ul className="experience-contribution-highlights">
+                  <li>
+                    <Users size={16} strokeWidth={1.75} aria-hidden="true" />
+                    <strong>12</strong>
+                    <span>member team</span>
+                  </li>
+                </ul>
               </li>
               <li className="experience-contribution-card">
                 <h4 className="display experience-contribution-title">Left Shift</h4>
@@ -174,6 +193,23 @@ export function ExperienceEducationSection() {
                   <strong>increasing L2-resolved incidents by 30% year over year</strong>. Maintained{" "}
                   <strong>100% team SLA compliance for three consecutive years</strong>.
                 </p>
+                <ul className="experience-contribution-highlights">
+                  <li>
+                    <LayoutGrid size={16} strokeWidth={1.75} aria-hidden="true" />
+                    <strong>600+</strong>
+                    <span>incidents</span>
+                  </li>
+                  <li>
+                    <TrendingUp size={16} strokeWidth={1.75} aria-hidden="true" />
+                    <strong>30%</strong>
+                    <span>L2 resolutions</span>
+                  </li>
+                  <li>
+                    <BadgeCheck size={16} strokeWidth={1.75} aria-hidden="true" />
+                    <strong>100%</strong>
+                    <span>SLA compliance</span>
+                  </li>
+                </ul>
               </li>
               <li className="experience-contribution-card">
                 <h4 className="display experience-contribution-title">Contextual tooltips</h4>
@@ -182,6 +218,13 @@ export function ExperienceEducationSection() {
                   Specialist team. Secured stakeholder approval and collaborated with the development team to
                   implement the enhancement, improving in-app guidance and user experience.
                 </p>
+                <ul className="experience-contribution-highlights">
+                  <li>
+                    <MousePointerClick size={16} strokeWidth={1.75} aria-hidden="true" />
+                    <strong>Tooltips</strong>
+                    <span>in-app guidance</span>
+                  </li>
+                </ul>
               </li>
             </ul>
           </div>

@@ -4146,6 +4146,37 @@ a.contact-row:focus-visible .contact-row-action svg {
   font-weight: 680;
 }
 
+.experience-contribution-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(6.4rem, 1fr));
+  gap: 0.55rem 0.75rem;
+  margin: auto 0 0;
+  padding: 0.9rem 0 0;
+  list-style: none;
+}
+
+.experience-contribution-highlights li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.12rem;
+  min-width: 0;
+  color: #e98c76;
+}
+
+.experience-contribution-highlights strong {
+  font-size: 0.95rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.experience-contribution-highlights span {
+  color: #716b65;
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
 @media (min-width: 768px) {
   .experience-contributions {
     grid-template-columns: repeat(2, minmax(0, 1fr));
