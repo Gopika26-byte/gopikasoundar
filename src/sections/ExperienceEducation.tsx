@@ -101,7 +101,7 @@ export function ExperienceEducationSection() {
               <figure className="experience-cover">
                 <img
                   src={cognizantOffice}
-                  alt="Cognizant office with the company name on the building"
+                  alt="Cognizant office with the company name on the glass facade"
                 />
               </figure>
               <div className="experience-role">

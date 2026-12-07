@@ -4034,7 +4034,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   width: 100%;
   height: clamp(6.4rem, 15.5vw, 10rem);
   object-fit: cover;
-  object-position: 42% 40%;
+  object-position: 18% 22%;
 }
 
 .experience-role {
