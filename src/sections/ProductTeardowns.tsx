@@ -40,7 +40,7 @@ const teardownHighlights: Record<string, { icon: LucideIcon; value: string; labe
 export function ProductTeardowns() {
   return (
     <section id="teardowns" className="bg-white/40" aria-labelledby="teardowns-heading">
-      <div className="mx-auto max-w-[1180px] px-5 py-14 sm:px-8 md:py-20">
+      <div className="mx-auto max-w-[1180px] px-5 py-12 sm:px-8 md:py-18">
         <Reveal id="teardowns-start">
           <div className="study-intro">
             <p className="study-intro-kicker">Product teardowns</p>
