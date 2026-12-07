@@ -4112,7 +4112,7 @@ a.contact-row:focus-visible .contact-row-action svg {
   padding: 1.15rem 1.15rem 1.25rem;
   color: #29232b;
   background: #ffffff;
-  border: 1px solid #f0e4dc;
+  border: 2px solid #d4c3b4;
   border-radius: 1rem;
   box-shadow: 0 8px 22px rgba(41, 35, 43, 0.05);
 }
