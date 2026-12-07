@@ -11,7 +11,7 @@ const caseStudyVisuals: Record<string, string> = {}
 export function Work() {
   return (
     <section id="work" className="bg-white/40">
-      <div className="mx-auto max-w-[1180px] px-5 py-20 sm:px-8 md:py-28">
+      <div className="mx-auto max-w-[1180px] px-5 py-14 sm:px-8 md:py-20">
         <Reveal>
           <div className="study-intro">
             <p className="study-intro-kicker">Featured work</p>
