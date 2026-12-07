@@ -2480,7 +2480,7 @@ h2[id] {
 .journey-about {
   background: #fffaf7;
   color: #49372f;
-  padding: 2.9rem 0 3.05rem;
+  padding: 2.55rem 0 2.7rem;
 }
 
 .journey-kicker-row {
@@ -2685,7 +2685,7 @@ h2[id] {
 
 @media (min-width: 960px) {
   .journey-about {
-    padding-top: 3.25rem;
+    padding-top: 2.9rem;
   }
 
   .journey-milestones {
@@ -3967,11 +3967,11 @@ a.contact-row:focus-visible .contact-row-action svg {
 .foundation {
   background: #fffdfb;
   color: #49372f;
-  padding: 3.05rem 0 3.25rem;
+  padding: 2.7rem 0 2.85rem;
 }
 
 .foundation-block--education {
-  margin-top: 1.9rem;
+  margin-top: 1.65rem;
 }
 
 .foundation-kicker {
