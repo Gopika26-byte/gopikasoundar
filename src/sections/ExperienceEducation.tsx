@@ -97,33 +97,35 @@ export function ExperienceEducationSection() {
             <p className="study-intro-lead">
               Working at the intersection of enterprise technology, problem-solving and product improvement.
             </p>
-            <figure className="experience-cover">
-              <img
-                src={cognizantOffice}
-                alt="Cognizant delivery centre in Chennai"
-              />
-              <figcaption>
-                Photograph by Cognizant,{" "}
-                <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license">
-                  CC BY-SA 2.0
-                </a>
-              </figcaption>
-            </figure>
-            <div className="experience-role">
-              <h3 className="display experience-company">Cognizant</h3>
-              <div className="experience-role-copy">
-                <p className="experience-role-title">App Ops Engineer – SEG</p>
-                <p className="experience-role-designation">Senior Systems Engineer | Track Lead</p>
-                <p className="experience-role-area">Enterprise Applications</p>
-                <p className="experience-role-project">
-                  <span>Project:</span> Bayer Crop Science{" "}
-                  <span className="experience-role-context">
-                    (A business of Bayer – Global Life Sciences Enterprise)
-                  </span>
-                </p>
+            <article className="experience-profile">
+              <figure className="experience-cover">
+                <img
+                  src={cognizantOffice}
+                  alt="Cognizant delivery centre in Chennai"
+                />
+                <figcaption>
+                  Photograph by Cognizant,{" "}
+                  <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license">
+                    CC BY-SA 2.0
+                  </a>
+                </figcaption>
+              </figure>
+              <div className="experience-role">
+                <h3 className="display experience-company">Cognizant</h3>
+                <div className="experience-role-copy">
+                  <p className="experience-role-title">App Ops Engineer – SEG</p>
+                  <p className="experience-role-designation">Senior Systems Engineer | Track Lead</p>
+                  <p className="experience-role-area">Enterprise Applications</p>
+                  <p className="experience-role-project">
+                    <span>Project:</span> Bayer Crop Science{" "}
+                    <span className="experience-role-context">
+                      (A business of Bayer – Global Life Sciences Enterprise)
+                    </span>
+                  </p>
+                </div>
+                <p className="experience-role-dates">2021 – Present</p>
               </div>
-              <p className="experience-role-dates">2021 – Present</p>
-            </div>
+            </article>
             <hr className="experience-rule" />
             <ul className="experience-contributions">
               <li className="experience-contribution-card">
