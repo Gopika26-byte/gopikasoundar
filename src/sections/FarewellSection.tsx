@@ -1,8 +1,7 @@
-import { Check, Copy, Download } from "lucide-react"
+import { Check, Copy } from "lucide-react"
 import { useEffect, useRef, useState } from "react"
-import { Link } from "react-router-dom"
 import farewellImage from "../assets/farewell-meadow.jpg"
-import { profile, resumeDownloadName } from "../data/site"
+import { profile } from "../data/site"
 import { copyText } from "../lib/clipboard"
 
 const FEEDBACK_MS = 1800
@@ -54,17 +53,6 @@ function FarewellContent() {
 function FarewellActions() {
   return (
     <div className="load-in mt-5 flex flex-wrap items-center gap-3 [animation-delay:160ms]">
-      {profile.resumeHref ? (
-        <a className="btn btn-secondary" href={profile.resumeHref} download={resumeDownloadName}>
-          <Download size={16} aria-hidden="true" />
-          Resume
-        </a>
-      ) : (
-        <Link className="btn btn-secondary" to="/resume">
-          <Download size={16} aria-hidden="true" />
-          Resume
-        </Link>
-      )}
       <a className="btn btn-secondary" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
         <LinkedInIcon />
         LinkedIn

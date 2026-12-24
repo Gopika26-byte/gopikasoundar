@@ -1,5 +1,5 @@
-import { Link, useLocation } from "react-router-dom"
-import { profile, resumeDownloadName } from "../data/site"
+import { useLocation } from "react-router-dom"
+import { profile } from "../data/site"
 import { SectionLink } from "./SectionLink"
 
 const year = new Date().getFullYear()
@@ -61,13 +61,6 @@ export function Footer() {
             <SectionLink id="contact" className="text-muted">
               Email — add address
             </SectionLink>
-          )}
-          {profile.resumeHref ? (
-            <a href={profile.resumeHref} download={resumeDownloadName}>
-              Résumé
-            </a>
-          ) : (
-            <Link to="/resume">Résumé</Link>
           )}
           <SectionLink id="work">Work</SectionLink>
           <SectionLink id="writing">Writing</SectionLink>

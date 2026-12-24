@@ -1,6 +1,6 @@
-import { Check, CloudDownload, Copy, ExternalLink, Mail, Phone } from "lucide-react"
-import { useEffect, useId, useRef, useState, type ReactNode } from "react"
-import { profile, resumeDownloadName } from "../../data/site"
+import { Check, Copy, ExternalLink, Mail, Phone } from "lucide-react"
+import { useEffect, useRef, useState, type ReactNode } from "react"
+import { profile } from "../../data/site"
 import { copyText } from "../../lib/clipboard"
 
 const FEEDBACK_MS = 1800
@@ -74,38 +74,6 @@ function LinkedInRow() {
   )
 }
 
-function ResumeDownloadButton() {
-  const [message, show] = useTransientMessage()
-  const noteId = useId()
-
-  if (profile.resumeHref) {
-    return (
-      <a className="contact-resume" href={profile.resumeHref} download={resumeDownloadName}>
-        Download resume
-        <CloudDownload size={17} aria-hidden="true" />
-      </a>
-    )
-  }
-
-  return (
-    <>
-      <button
-        type="button"
-        className="contact-resume"
-        aria-disabled="true"
-        aria-describedby={noteId}
-        onClick={() => show("Resume coming soon.")}
-      >
-        Download resume
-        <CloudDownload size={17} aria-hidden="true" />
-      </button>
-      <p id={noteId} className="contact-resume-note" role="status">
-        {message}
-      </p>
-    </>
-  )
-}
-
 export function ContactPanelContent() {
   return (
     <>
@@ -130,9 +98,6 @@ export function ContactPanelContent() {
           <LinkedInRow />
         </li>
       </ul>
-      <div className="contact-resume-wrap">
-        <ResumeDownloadButton />
-      </div>
     </>
   )
 }
