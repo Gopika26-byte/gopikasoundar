@@ -7,7 +7,6 @@ import type { PortfolioNavState } from "./data/teardowns"
 import { CaseStudyPage } from "./pages/CaseStudyPage"
 import { Home } from "./pages/Home"
 import { NotePage } from "./pages/NotePage"
-import { ResumePage } from "./pages/ResumePage"
 import { TeardownPage } from "./pages/TeardownPage"
 
 function ScrollManager() {
@@ -84,7 +83,6 @@ function Shell() {
           <Route path="/" element={<Home />} />
           <Route path="/work/:slug" element={<CaseStudyPage />} />
           <Route path="/notes/:slug" element={<NotePage />} />
-          <Route path="/resume" element={<ResumePage />} />
           <Route path="/product-teardowns/:slug" element={<TeardownPage />} />
           <Route
             path="*"
